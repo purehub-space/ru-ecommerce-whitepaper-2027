@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 俄罗斯电商白皮书 · Round2expo</title>
+<meta name="description" content="2027 俄罗斯电商白皮书：合规重塑期的市场结构、品类机会与出海路径。数据截至 2026 年 12 月 12 日。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232A1712'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23B4802E' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --navy:#2A1712; --navy2:#5A3626; --slate:#8A6A55; --mist:#D8BE93; --paper:#E6D2B0;
+  --bg:#F9EFDB; --ink:#2A1712; --ink2:#4A332A; --line:#E2CDA8; --accent:#B4802E;
+  --red:#B3231C; --gold:#B4802E; --card:#FFFCF3;
+  --serif:"Noto Serif SC","Songti SC",serif;
+  --sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.85;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--navy);text-decoration:none;border-bottom:1px solid rgba(42,23,18,.25)}
+a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+
+/* ===== 顶部导航 ===== */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(251,250,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1280px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:24px}
+.brand{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.06em;color:var(--navy);white-space:nowrap;display:flex;align-items:center;gap:9px}
+.brand img{height:14px;width:auto;display:block}
+.brand .bt{letter-spacing:.02em}
+.foot-logo{height:18px;width:auto;display:block}
+.colo-logo{height:20px;width:auto;display:block;margin:0 0 14px auto}
+.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:18px;overflow-x:auto;font-size:13px;color:var(--ink2);scrollbar-width:none}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{border:0;white-space:nowrap;padding:2px 0}
+.navlinks a:hover{color:var(--accent)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* ===== 封面 ===== */
+.hero{position:relative;min-height:92vh;display:flex;overflow:hidden;background:#F1E0BE;border-bottom:1px solid var(--mist)}
+.hero-art{position:absolute;inset:0}
+.hero-art img{width:100%;height:100%;object-fit:cover;object-position:58% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(249,239,219,.985) 0%,rgba(249,239,219,.97) 32%,rgba(249,239,219,.88) 45%,rgba(249,239,219,.4) 58%,rgba(249,239,219,0) 70%)}
+.hero-inner{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:76px 28px 54px;width:100%;display:flex;flex-direction:column;justify-content:space-between;gap:44px;color:var(--ink)}
+.hero-top{max-width:660px}
+.hero-logo{height:30px;width:auto;margin-bottom:34px}
+.kicker{font-family:"IBM Plex Sans",var(--sans);font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--red);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.kicker:before{content:"";width:32px;height:2px;background:var(--red);flex:none}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(30px,3.55vw,48px);line-height:1.24;margin:0 0 12px;letter-spacing:.01em;color:var(--ink)}
+.hero h2{font-family:var(--serif);font-weight:400;font-size:clamp(16px,1.6vw,22px);color:#6B4A38;margin:0;line-height:1.65}
+.hero-rule{width:76px;height:3px;background:var(--gold);margin:26px 0 0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 30px;font-size:13px;color:#7A5743;border-top:1px solid rgba(42,23,18,.2);padding-top:18px;max-width:600px}
+.hero-meta b{color:var(--ink);font-weight:600}
+.hero-mark{font-family:"IBM Plex Sans",var(--sans);font-size:10.5px;letter-spacing:.24em;color:var(--red);text-transform:uppercase;margin:14px 0 0}
+.hero-bottom{max-width:640px;background:rgba(249,239,219,.94);border-left:3px solid var(--red);padding:18px 22px 18px 20px}
+.hero-bottom .hero-meta{border-top:1px solid rgba(42,23,18,.22);padding-top:14px}
+
+/* 纸纹 */
+body:before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ===== 布局 ===== */
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+.layout{display:grid;grid-template-columns:186px minmax(0,1fr);gap:56px;padding:56px 0 40px}
+.toc{position:sticky;top:78px;align-self:start;font-size:13px;line-height:1.5;max-height:calc(100vh - 110px);overflow:auto}
+.toc-tip{display:none;font-size:11.5px;color:var(--slate);margin:12px 0 16px;letter-spacing:.04em}
+.toc-t{font-family:"IBM Plex Sans",var(--sans);font-size:10.5px;letter-spacing:.2em;color:var(--slate);margin-bottom:12px}
+.toc a{display:block;border:0;color:var(--ink2);padding:5px 0 5px 10px;border-left:1px solid var(--line)}
+.toc a:hover,.toc a.on{color:var(--navy);border-left-color:var(--accent);background:rgba(180,128,46,.06)}
+.toc a.sub{padding-left:22px;font-size:12.5px;color:#8A6A55}
+main{min-width:0}
+
+/* ===== 摘要卡片 ===== */
+.gist{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy);padding:34px 34px 26px;margin-bottom:56px;box-shadow:0 1px 2px rgba(42,23,18,.04)}
+.gist h3{font-family:var(--serif);font-size:15px;letter-spacing:.14em;color:var(--navy);margin:0 0 18px;font-weight:700}
+.gist ol{margin:0;padding-left:0;list-style:none;counter-reset:g}
+.gist li{counter-increment:g;position:relative;padding:10px 0 10px 40px;border-top:1px dashed var(--line);font-size:15.5px;line-height:1.75;color:var(--ink2)}
+.gist li:first-child{border-top:0}
+.gist li:before{content:counter(g,decimal-leading-zero);position:absolute;left:0;top:11px;font-family:"IBM Plex Sans",sans-serif;font-size:12px;color:var(--red);letter-spacing:.05em}
+.gist li b{color:var(--navy);font-weight:600}
+
+/* ===== 标题 ===== */
+h2.sec{font-family:var(--serif);font-size:clamp(23px,2.6vw,33px);font-weight:700;line-height:1.4;color:var(--navy);margin:62px 0 6px;padding-top:24px;border-top:2px solid var(--navy);letter-spacing:.01em;display:flex;gap:16px;align-items:baseline}
+h2.sec em{font-family:"IBM Plex Sans",sans-serif;font-style:normal;font-size:13px;color:var(--red);letter-spacing:.1em;font-weight:600;flex:none}
+h2.sec:first-of-type{margin-top:0}
+h3.sub{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--navy2);margin:40px 0 10px;line-height:1.55;letter-spacing:.01em}
+h3.sub:before{content:"";display:inline-block;width:16px;height:1px;background:var(--accent);vertical-align:.32em;margin-right:10px}
+p{margin:0 0 18px;font-size:16.5px;line-height:1.95;color:var(--ink2);text-align:left;text-indent:2em}
+main p.deck,.note,.fignote,.hero p,.colophon p,figcaption,caption,td,th,.stat,.qcard p,.gist li,.pull span{text-indent:0}
+p.lead{font-size:18px;color:var(--ink);line-height:1.9}
+p b,li b{color:var(--navy);font-weight:600}
+.deck{font-size:15px;color:var(--slate);border-left:2px solid var(--paper);padding-left:16px;margin:0 0 26px;line-height:1.8}
+
+/* ===== 图片 ===== */
+figure{margin:32px 0 26px}
+figure img{width:100%;height:auto;background:#EAD5B2;border:1px solid var(--line);filter:saturate(.74) sepia(.22) contrast(1.03)}
+figure img.cool{filter:sepia(.42) saturate(.62) hue-rotate(-8deg) contrast(1.06) brightness(1.02)}
+figcaption{font-size:12.5px;color:var(--slate);line-height:1.7;margin-top:10px;padding-left:2px}
+figcaption b{color:var(--ink2);font-weight:600}
+.fig-wide{margin-left:calc(-1 * 0px)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0 38px}
+.grid2 figure{margin:0}
+.grid2 figure img{aspect-ratio:4/3;object-fit:cover}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0 38px}
+.grid3 figure{margin:0}
+.grid3 figure img{aspect-ratio:1/1;object-fit:cover}
+
+/* ===== 数据卡 ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:32px 0 40px}
+.stat{background:var(--card);padding:20px 18px}
+.stat .n{font-family:"IBM Plex Sans",var(--sans);font-size:27px;font-weight:600;color:var(--navy);letter-spacing:-.02em;line-height:1.2}
+.stat .n small{font-size:13px;font-weight:500;color:var(--slate);margin-left:2px}
+.stat .l{font-size:12.5px;color:var(--slate);margin-top:6px;line-height:1.5}
+
+/* ===== 表格 ===== */
+.tblwrap{margin:30px 0 36px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:13.5px;background:var(--card);min-width:600px}
+caption{text-align:left;font-size:12.5px;color:var(--slate);padding:0 0 9px;caption-side:top}
+caption b{color:var(--ink2)}
+th{background:#F1DFBF;color:var(--navy);font-weight:600;text-align:left;padding:11px 12px;border-bottom:1px solid var(--mist);font-size:12.5px;letter-spacing:.02em;line-height:1.5}
+td{padding:10px 12px;border-bottom:1px solid #EDD9B8;color:var(--ink2);vertical-align:top;line-height:1.65}
+tbody tr:hover{background:#FBF2E1}
+td.num,th.num{text-align:right;font-family:"IBM Plex Sans",var(--sans);font-variant-numeric:tabular-nums}
+td b{color:var(--navy)}
+.up{color:#5F6B3F;font-weight:600}
+.down{color:#B3231C;font-weight:600}
+.note{font-size:12px;color:var(--slate);margin:8px 0 32px;line-height:1.75}
+.fignote{font-size:12.5px;color:var(--slate);margin:12px 0 30px;line-height:1.8}
+.fignote b{color:var(--ink2);font-weight:600}
+section[id],h2.sec[id],h3.sub[id]{scroll-margin-top:86px}
+
+/* ===== 图表 ===== */
+.chart{background:var(--card);border:1px solid var(--line);padding:22px 22px 14px;margin:30px 0 8px}
+.chart .ct{font-size:13px;font-weight:600;color:var(--navy);margin-bottom:4px}
+.chart .cs{font-size:11.5px;color:var(--slate);margin-bottom:14px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .src{font-size:11px;color:#A08165;margin-top:6px}
+svg text{font-family:"IBM Plex Sans","Noto Sans SC",sans-serif}
+
+/* ===== 引用块 ===== */
+.pull{border-left:3px solid var(--navy);background:var(--card);padding:22px 26px;margin:34px 0;font-family:var(--serif);font-size:19px;line-height:1.8;color:var(--navy);font-weight:600}
+.pull span{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--slate);margin-top:10px;line-height:1.7}
+
+ul.pts{margin:0 0 22px;padding-left:0;list-style:none}
+ul.pts li{position:relative;padding-left:20px;margin-bottom:10px;font-size:16px;line-height:1.9;color:var(--ink2)}
+ul.pts li:before{content:"";position:absolute;left:2px;top:.85em;width:6px;height:6px;border:1px solid var(--accent);transform:rotate(45deg)}
+
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:30px 0 36px}
+.qcard{background:var(--card);border:1px solid var(--line);padding:24px}
+.qcard .q{font-size:12px;letter-spacing:.14em;color:var(--accent);margin-bottom:8px}
+.qcard .v{font-family:"IBM Plex Sans",var(--sans);font-size:30px;font-weight:600;line-height:1.2}
+.qcard .d{font-size:13.5px;color:var(--ink2);margin-top:10px;line-height:1.75}
+
+/* ===== 尾注 ===== */
+.refs{margin-top:60px;border-top:2px solid var(--navy);padding-top:24px}
+.refs ol{padding-left:22px;font-size:12.5px;line-height:1.9;color:var(--slate)}
+.refs li{margin-bottom:6px}
+.refs a{border-bottom-color:rgba(42,23,18,.2)}
+.colophon{margin:48px 0 0;padding:26px 0 0;border-top:1px solid var(--line);font-size:12.5px;color:var(--slate);line-height:1.9}
+.sign{font-family:var(--serif);font-size:16px;color:var(--navy);text-align:right;margin-top:26px;line-height:1.9}
+
+.dl{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:44px 0 10px;padding:22px 26px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red)}
+.dl-t{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:600;line-height:1.5}
+.dl-t span{display:block;font-family:var(--sans);font-size:12.5px;color:var(--slate);font-weight:400;margin-top:5px;letter-spacing:.02em}
+.dl-btn{display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#FFF7E8;padding:13px 24px;font-size:14px;font-weight:600;letter-spacing:.06em;border:0;text-decoration:none;transition:background .18s}
+.dl-btn:hover{background:#8C1A14;color:#FFF7E8;border:0}
+.dl-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:620px){.dl{padding:18px;gap:14px}.dl-btn{width:100%;justify-content:center}}
+
+footer{background:#2A1712;color:#D9BE96;margin-top:36px;border-top:3px solid var(--red)}
+footer .in{max-width:1280px;margin:0 auto;padding:32px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 28px;font-size:12px;letter-spacing:.02em}
+
+@media (max-width:1000px){
+  .layout{grid-template-columns:1fr;gap:0}
+  .toc{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid2,.grid3,.quote-grid{grid-template-columns:1fr}
+  .hero{min-height:auto;display:block}
+  .hero-art{position:relative;inset:auto;height:46vh}
+  .hero-art img{object-position:60% 42%}
+  .hero:after{display:none}
+  .hero-inner{padding:34px 20px 40px;gap:26px}
+  .hero-logo{height:17px;margin-bottom:22px}
+  .hero-meta{gap:8px 22px}
+}
+@media (max-width:620px){
+  .wrap,.topbar-inner{padding-left:18px;padding-right:18px}
+  .toc-tip{display:block}
+  table{min-width:0;font-size:11.5px}
+  th,td{padding:8px 6px;font-size:11.5px}
+  .chart{overflow:visible;padding:15px 12px 8px;margin-left:-18px;margin-right:-18px;border-left:0;border-right:0}
+  .chart svg{min-width:0;width:100%;display:block;margin:0 auto}
+  .tblwrap{overflow-x:visible;background:none}
+  h2.sec{font-size:20px;gap:9px;line-height:1.42;letter-spacing:.01em}
+  .navlinks a{min-height:44px;display:inline-flex;align-items:center}
+  .brand .bt{display:none}
+  .brand img{height:12px}
+  .stat .l{font-size:13.5px}
+  th,td{padding:8px 6px;font-size:11.5px}
+  .tblwrap{margin:26px 0 30px}
+  .fignote{font-size:12px}
+  p{font-size:15.5px}
+  .gist{padding:24px 20px}
+  .stats{grid-template-columns:1fr 1fr}
+  
+}
+
+/* ===== 打印 / 导出 PDF ===== */
+@media print{
+  @page{size:A4;margin:14mm 12mm;background:#FAF2E0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{background:transparent}
+  body{font-size:10.5pt}
+  body:before{display:none}
+  .topbar,.toc,.progress,.hero-mark,.toc-tip,.dl{display:none}
+  .layout{display:block;padding:0}
+  .wrap{padding:0;max-width:none}
+  .hero{min-height:0;height:269mm;display:block;border-bottom:0;overflow:hidden}
+  .hero-art{position:relative;height:150mm}
+  .hero-art img{object-position:58% 45%}
+  .hero:after{display:none}
+  .hero-inner{height:119mm;padding:11mm 0 0;gap:6mm}
+  .hero h1{font-size:26pt}
+  .hero-top{max-width:none}
+  h2.sec{margin-top:9mm;font-size:17pt;break-before:auto}
+  p{orphans:3;widows:3}
+  h3.sub,h2.sec{break-after:avoid}
+  figure,.chart,.tblwrap,.gist,.qcard,.pull,.stats{break-inside:avoid}
+  .quote-grid{break-inside:auto}
+  .grid2{grid-template-columns:1fr 1fr;display:grid;gap:6mm}
+  .grid3{grid-template-columns:1fr 1fr 1fr;display:grid;gap:5mm}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  figure img{max-height:112mm;object-fit:contain}
+  .grid2 figure img,.grid3 figure img{aspect-ratio:4/3;height:auto;object-fit:cover}
+  table{font-size:9pt}
+  th,td{padding:5px 6px}
+  a{color:var(--ink);border:0}
+  .refs ol{font-size:8.5pt;line-height:1.75}
+  footer{margin-top:0;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+
+<!-- ===== 顶部导航 ===== -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UG9ebvE3poqNYGxLuvucXFhDnIg" alt="ROUND2EXPO"><span class="bt">/ 白皮书</span></div>
+    <nav class="navlinks">
+      <a href="#s1">基本盘</a>
+      <a href="#s2">市场规模</a>
+      <a href="#s3">平台格局</a>
+      <a href="#s4">消费者</a>
+      <a href="#s5">品类</a>
+      <a href="#s6">制度变局</a>
+      <a href="#s7">单位经济</a>
+      <a href="#s8">风险</a>
+      <a href="#s9">建议</a>
+      <a href="#appendix">附录</a>
+    </nav>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<!-- ===== 封面 ===== -->
+<header class="hero">
+  <div class="hero-art"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QFC6bnAzdoJke3x9iLrcF8Ynn6d" alt="中俄跨境铁路主题主视觉"></div>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <img class="hero-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UG9ebvE3poqNYGxLuvucXFhDnIg" alt="ROUND2EXPO">
+      <div class="kicker">White Paper · Russia E-Commerce 2027</div>
+      <h1>2027 俄罗斯电商白皮书</h1>
+      <h2>合规重塑期的市场结构与出海路径</h2>
+      <div class="hero-rule"></div>
+    </div>
+    <div class="hero-bottom">
+      <div class="hero-meta">
+        <span>数据截至 <b>2026 年 12 月 12 日</b></span>
+        <span>展望区间 <b>2027—2029</b></span>
+        <span>编制 <b>ROUND2EXPO 团队</b></span>
+      </div>
+      <p class="hero-mark">R2 White Paper Series · No.02</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<div class="layout">
+
+  <!-- ===== 侧边目录 ===== -->
+  <aside class="toc">
+    <div class="toc-t">CONTENTS</div>
+    <div class="toc-tip">移动端表格与图表可左右滑动</div>
+    <a href="#gist">核心结论</a>
+    <a href="#s0">执行摘要</a>
+    <a href="#s1">01 市场基本盘</a>
+    <a href="#s1-1" class="sub">增长停滞，工资不难看</a>
+    <a href="#s1-2" class="sub">人口结构与需求分层</a>
+    <a href="#s1-3" class="sub">汇率是隐形税</a>
+    <a href="#s1-4" class="sub">出口结构转向小包</a>
+    <a href="#s2">02 市场规模</a>
+    <a href="#s2-1" class="sub">15 万亿的盘子</a>
+    <a href="#s2-2" class="sub">96 亿单，客单价在跌</a>
+    <a href="#s2-3" class="sub">渗透率 21.6%</a>
+    <a href="#s2-4" class="sub">跨境占 3.4%</a>
+    <a href="#s2-5" class="sub">八成在双都之外</a>
+    <a href="#s3">03 平台格局</a>
+    <a href="#s4">04 消费者</a>
+    <a href="#s5">05 品类结构</a>
+    <a href="#s6">06 制度变局</a>
+    <a href="#s7">07 单位经济</a>
+    <a href="#s8">08 风险与指标</a>
+    <a href="#s9">09 战略建议</a>
+    <a href="#s10">10 结论</a>
+    <a href="#appendix">附录</a>
+  </aside>
+
+  <main>
+
+  <!-- ===== 核心结论 ===== -->
+  <section class="gist" id="gist">
+    <h3>核心结论</h3>
+    <ol>
+      <li><b>市场仍在长。</b>2026 年前 9 个月线上交易 10.85 万亿卢布、同比 +16.6%，全年两家机构分别给出 15.0 万亿（Data Insight）与 15.7 万亿（АКИТ），线上占社会消费品零售 21.6%。</li>
+      <li><b>红利在退。</b>2027 年起 200 欧元以下包裹按 22% 征增值税且不适用 10% 优惠税率，200 欧元以上叠加 5% 全额关税，两项税额合计约当货值 28.1%。</li>
+      <li><b>格局在变。</b>Wildberries 与 Ozon 合计占 77%，但 Wildberries 在 8 月下旬—9 月中旬的统计窗口内卖家营收同比 -17%，大卖家在 Wildberries 的销售占比由 57.5% 降至 41.2%。</li>
+      <li><b>机会在下沉与轻小件。</b>莫斯科与圣彼得堡仅占 20.8%，宠物用品、手工创意、药房、园艺五金为高增速带。</li>
+      <li><b>结论。</b>低值铺货的算术已经不成立；2027 年可行的路径是"高毛利轻小件跨境测款 + 一般贸易合规放量"的双轨结构。</li>
+    </ol>
+  </section>
+
+  <!-- ===== 执行摘要 ===== -->
+  <h2 class="sec" id="s0"><em>00</em>执行摘要</h2>
+  <p class="lead">2027 年跨境增值税与强制标识双重新规落地之后，中国卖家还能不能做、以什么结构做、在哪些品类做，是这份白皮书要回答的问题。</p>
+  <p>数据截至 2026 年 12 月 12 日。全文按市场规模、平台格局、消费者、品类结构、税制与准入、单位经济六组证据展开，最后落到按企业类型划分的路径。</p>
+
+  <p><b>第一条主线是规模确定、利润下移。</b>俄罗斯电商大盘 2026 年前 9 个月达 10.85 万亿卢布，同比 +16.6%，增速较 2025 年的 29% 明显放缓，但仍显著高于名义零售增速，渗透率继续爬升。与此同时，跨境通道的成本优势正在被制度性地削平：22% 增值税将跨境商品相对本土商品的 12 个百分点税率劣势固化为常态，跨境卖家的可用利润空间从"结构性套利"退化为"运营效率竞争"。</p>
+
+  <p><b>第二条主线是双寡头内部的再平衡。</b>Эйлер 预测 2026 年 Wildberries 与 Ozon 合计占线上交易 77%，集中度继续上升，但份额扩张的斜率已从年度 11 个百分点降至 5 个百分点。Wildberries 一侧在失血：统计窗口 8 月 23 日—9 月 21 日，其卖家营收 2,907 亿卢布、同比 -17%，Ozon 同期 +23%；大卖家在 Wildberries 的销售占比从 1 月的 57.5% 掉到 8 月的 41.2%，需求正向 Ozon 与线下迁移。流量结构变了，铺货的账要重算。</p>
+
+  <p><b>第三条主线是可做的品类在收缩、但没消失。</b>税负抬升对低客单价、低毛利的标品冲击最大；对 3,000 卢布以上、毛利 50% 以上、体积重量小的品类，22% 增值税仍可被吸收。结合增速与竞争度，我们把宠物用品、手工创意、汽车用品、园艺五金、家居收纳列为优先带，把服装鞋靴、儿童玩具列为"合规优先于增长"的观察带。</p>
+
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PVuLb54YFozH69xBwu8cwJGAnPd" alt="莫斯科国际商务中心夜景">
+    <figcaption><b>图 1</b>　莫斯科是俄罗斯电商的定价中枢，但只贡献 15.1% 的交易额。2026 年前 9 个月，双都之外的联邦主体贡献了近 80%。图片来源：图虫创意。</figcaption>
+  </figure>
+
+
+
+  <!-- ===== 01 ===== -->
+  <h2 class="sec" id="s1"><em>01</em>市场基本盘：增长停了，购买力还在</h2>
+  <p class="deck">名义收入在涨、实际购买力贴地，汇率又成了利润的隐形税。平台涨价、消费者比价、卖家受压，都从这里来。</p>
+
+  <h3 class="sub" id="s1-1">增长接近停滞，但工资与就业数据并不难看</h3>
+  <p>2026 年俄罗斯 GDP 增速被俄央行与世行同时下修至 0.7%—0.8%，机构预测 2027 年 1.1%、2028 年 1.5%。0.7 到 1.1 只差 0.4 个百分点，落在预测误差范围内，"降息之后的低位企稳"。真正的约束是失业率 2.2% 背后的劳动力短缺，它把潜在增速压在了 1%—2% 之间。这是"高技术投入、低产出弹性"的组合：2026 年三季度名义 GDP 达 60.8 万亿卢布，但实际产出几乎不增。</p>
+  <p>居民端的数据更好看。2026 年上半年人均月名义货币收入 72,500 卢布、同比 +7.3%（一季度 68,285、二季度 76,716）；8 月全国平均月名义工资 103,014 卢布，制造业 108,721 卢布；失业率维持 2.2%，就业人口约 7,500 万、失业人口仅 170 万；最低月薪 27,093 卢布。</p>
+  <p>扣掉通胀之后，增长几乎消失：居民实际可支配收入上半年仅 +1.5%，实际货币收入 +1.2%，实际工资 8 月同比 +3.3%。这意味着消费的增量来自"同样的钱买更多、更便宜的替代品"，电商渗透率因此在消费降级中反而上升。</p>
+
+  <div class="stats">
+    <div class="stat"><div class="n">0.7<small>%</small></div><div class="l">2026 年 GDP 增速（预测）</div></div>
+    <div class="stat"><div class="n">2.2<small>%</small></div><div class="l">失业率，接近全民就业</div></div>
+    <div class="stat"><div class="n">+1.5<small>%</small></div><div class="l">2026 上半年实际可支配收入</div></div>
+    <div class="stat"><div class="n">88.0</div><div class="l">2027 年美元兑卢布年均（预测）</div></div>
+  </div>
+
+  <div class="tblwrap">
+  <table><caption><b>表 1</b>　俄罗斯宏观核心指标（2024—2028）</caption>
+    <colgroup><col style="width:26%"><col style="width:14.8%"><col style="width:14.8%"><col style="width:14.8%"><col style="width:14.8%"><col style="width:14.8%"></colgroup>
+    <thead><tr><th>指标</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th><th class="num">2027</th><th class="num">2028</th></tr></thead>
+    <tbody>
+      <tr><td>实际 GDP 增速</td><td class="num">4.9%</td><td class="num">1.0%</td><td class="num">0.7%</td><td class="num">1.1%</td><td class="num">1.5%</td></tr>
+      <tr><td>通胀（年末）</td><td class="num">9.5%</td><td class="num">5.6%</td><td class="num">7.4%</td><td class="num">5.2%</td><td class="num">4.3%</td></tr>
+      <tr><td>年均基准利率</td><td class="num">17.5%</td><td class="num">19.2%</td><td class="num">14.6%</td><td class="num">13.5%</td><td class="num">11.0%</td></tr>
+      <tr><td>美元兑卢布（年均）</td><td class="num">92.4</td><td class="num">83.4</td><td class="num">79.5</td><td class="num">88.0</td><td class="num">94.2</td></tr>
+      <tr><td>居民实际可支配收入</td><td class="num">8.2—9.9%</td><td class="num">7.7%</td><td class="num">1.5%<sup>*</sup></td><td class="num">1.8%</td><td class="num">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">* 2026 年为上半年值。数据来源：俄央行 2026 年 12 月宏观调查、世界银行、俄联邦统计局、GlobalMacroData。2027—2028 年为机构预测值。</p>
+
+  <h3 class="sub" id="s1-2">人口结构把需求切成了三块</h3>
+  <p>俄罗斯人口 1.4339 亿（联合国 2024 年修订）至 1.4610 亿（俄统计局 2025 年末），两套数据差约 270 万。更关键的是结构：0—14 岁占 16.7%、15—64 岁占 64.9%、65 岁以上占 18.4%，中位年龄 40.7—41.7 岁；女性占 53.7%（7,694 万），男性 46.3%（6,646 万），在 65 岁以上人群中男女比达 1:3.4。</p>
+  <p>低生育率是长期约束：2025 年出生约 117—124 万、死亡 187—193 万，总和生育率 1.37—1.47。这直接解释了为什么母婴类目天花板有限、而宠物与"悦己型"消费持续走强——家庭结构小型化之后，可支配支出向陪伴型、兴趣型消费转移。</p>
+  <p>空间结构同样重要。人口密度仅 8.8—9 人/平方公里，城镇化率 75.25%，但 11 个百万级城市集中了约 24% 的人口与 40% 的电商交易额。莫斯科 1,315 万、莫斯科州 860 万、圣彼得堡 560 万、新西伯利亚 163 万、叶卡捷琳堡 154 万。</p>
+  <div class="pull">任何全国性铺货都必须先解决 2,000 公里半径之外的履约，否则只能吃到双都市场。<span>区域结构对履约的直接含义</span></div>
+
+  <h3 class="sub" id="s1-3">汇率是利润的隐形税，而且方向不利</h3>
+  <p>俄央行 2026 年 12 月调查给出的路径是：2026 年美元兑卢布年均 79.5，2027 年 88.0，2028 年 94.2，2029 年 96.9。也就是说，2027 年卢布对美元预计贬值约 10.7%。</p>
+  <p>对以人民币采购、以卢布销售的卖家，这构成双重挤压：一是收入端折算回人民币缩水约 10%；二是为对抗通胀，平台侧的售价上调能力有限。2026 年 8 月下旬至 9 月中旬 Wildberries 卖家营收同比 -17%、Ozon +23%，同期两家均在压缩补贴，说明价格弹性已经打到极限——涨价的空间被消费者的实际购买力锁死了。</p>
+  <p>实务上，跨境卖家应当在定价模型里固定一档 8%—12% 的汇率缓冲，并把回款周期纳入现金流测算：Ozon 提供的"账期换佣金"（延迟 14—168 天回款，佣金下调 0.45%—5.4%）本质是一笔年化两位数的短期融资，用不用取决于自有资金成本。</p>
+
+  <h3 class="sub" id="s1-4">中俄贸易的出口结构正在从整机转向小包</h3>
+  <p>2026 年 1—10 月，中俄双边贸易 2,424.85 亿美元、同比 +32.1%，其中中国对俄出口 1,092.6 亿美元（+33.0%）、自俄进口 1,332.25 亿美元（+31.5%）；前 11 个月进一步升至 2,717.96 亿美元（+33.4%），仅用 10 个月就超过 2025 年全年 2,279 亿美元的水平。</p>
+
+  <div class="chart">
+    <div class="ct">中俄双边贸易额：十个月跑完一整年</div>
+    <div class="cs">单位：亿美元　｜　2026 年为 1—10 月与 1—11 月累计值</div>
+    <svg viewBox="0 0 720 260" role="img" aria-label="中俄贸易额柱状图">
+      <g stroke="#E2CDA8" stroke-width="1">
+        <line x1="60" y1="210" x2="700" y2="210"/>
+        <line x1="60" y1="155" x2="700" y2="155" stroke-dasharray="2 4"/>
+        <line x1="60" y1="100" x2="700" y2="100" stroke-dasharray="2 4"/>
+        <line x1="60" y1="45" x2="700" y2="45" stroke-dasharray="2 4"/>
+      </g>
+      <g fill="#A08165" font-size="10" text-anchor="end">
+        <text x="52" y="214">0</text><text x="52" y="159">1,000</text><text x="52" y="104">2,000</text><text x="52" y="49">3,000</text>
+      </g>
+      <g>
+        <rect x="110" y="75" width="86" height="135" fill="#2A1712"/>
+        <rect x="250" y="85" width="86" height="125" fill="#8A6A55"/>
+        <rect x="390" y="76" width="86" height="134" fill="#5A3626"/>
+        <rect x="530" y="60" width="86" height="150" fill="#B4802E"/>
+      </g>
+      <g font-size="12" fill="#2A1712" text-anchor="middle" font-weight="600">
+        <text x="153" y="66">2,448</text><text x="293" y="76">2,279</text><text x="433" y="66">2,425</text><text x="573" y="51">2,718</text>
+      </g>
+      <g font-size="11" fill="#4A332A" text-anchor="middle">
+        <text x="153" y="230">2024 全年</text>
+        <text x="293" y="230">2025 全年</text>
+        <text x="433" y="230">2026 年 1—10 月</text>
+        <text x="573" y="230">2026 年 1—11 月</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：中国海关总署、对外经贸大学数字经济实验室。</div>
+  </div>
+  <p class="fignote"><b>图 2</b>　中俄双边贸易额：2026 年前 10 个月 2,425 亿美元，已超过 2025 年全年；11 月单月 289.4 亿美元，创同期新高。</p>
+
+  <p>结构上有两个变化。第一，中国商品已占俄罗斯进口总额约 38%—40%，从"备选供应商"变成"默认供应商"。第二，增长最快的是低值简化报关通道：HS 9804（中国海关第 98 章"低值简易通关"，八位码 98040000）项下对俄出口 74 亿美元、同比 +223.4%，占对俄出口 6.8%。这一条通道 2024 年月均不足 1 亿美元，2026 年起三个月移动平均已达约 8.5 亿美元/月。</p>
+
+  <div class="chart">
+    <div class="ct">中国对俄出口结构：低值通道成为第四大类</div>
+    <div class="cs">单位：亿美元　｜　2026 年 1—10 月，按 HS 二位章节</div>
+    <svg viewBox="0 0 720 300" role="img" aria-label="中国对俄出口结构条形图">
+      <g font-size="11.5" fill="#4A332A">
+        <text x="0" y="30">HS 84 机械器具</text>
+        <text x="0" y="75">HS 87 车辆及零件</text>
+        <text x="0" y="120">HS 85 电机电气</text>
+        <text x="0" y="165">HS 9804 低值通关</text>
+        <text x="0" y="210">HS 39 塑料制品</text>
+        <text x="0" y="255">HS 73 钢铁制品</text>
+      </g>
+      <g>
+        <rect x="170" y="17" width="440" height="18" fill="#2A1712"/>
+        <rect x="170" y="62" width="325" height="18" fill="#5A3626"/>
+        <rect x="170" y="107" width="323" height="18" fill="#5A3626"/>
+        <rect x="170" y="152" width="144" height="18" fill="#B4802E"/>
+        <rect x="170" y="197" width="86" height="18" fill="#8A6A55"/>
+        <rect x="170" y="242" width="56" height="18" fill="#8A6A55"/>
+      </g>
+      <g font-size="12" fill="#2A1712" font-weight="600">
+        <text x="620" y="31">226</text><text x="505" y="76">167</text><text x="503" y="121">166</text><text x="324" y="166">74</text><text x="266" y="211">44</text><text x="236" y="256">29</text>
+      </g>
+      <g font-size="10.5" fill="#A08165">
+        <text x="620" y="45">+5.8%</text><text x="505" y="90">+64.2%</text><text x="503" y="135">+41.6%</text><text x="324" y="180">+223.4%</text><text x="266" y="225">+46.0%</text><text x="236" y="270">+43.5%</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：中国海关总署、对外经贸大学数字经济实验室月度监测。</div>
+  </div>
+  <p class="fignote"><b>图 3</b>　中国对俄出口的前六大类商品。低值通关项下 74 亿美元，一年增长 2.2 倍，是增速最快的一类。</p>
+
+  <p>这条通道的意义在于：它同时是电商包裹的通道和监管的盲区。2026 年 9 月起，多家机构已将其列为"可能掩盖两用物项"的高风险科目；俄方 2027 年新规把跨境运营商与平台一并纳入监管，正是对这一通道的制度化收口。押注这条通道的卖家，2027 年会直接失去这条通道。</p>
+
+  <div class="grid2">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ky2bbfVaGo6mVexW99TczO6Tnof" alt="中欧班列集装箱换装场">
+      <figcaption><b>图 4</b>　连云港中哈物流合作基地的集装箱换装场。铁路 20—25 天到莫斯科，是跨境备货的主力通道。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AzRkbLSsaobszvxTTwEcrjq4n8f" alt="霍尔果斯口岸中欧班列">
+      <figcaption><b>图 5</b>　霍尔果斯口岸的中欧班列。西通道与东通道的时效差 7—10 天，决定了大促备货的发运窗口。</figcaption>
+    </figure>
+  </div>
+
+  <!-- ===== 02 ===== -->
+  <h2 class="sec" id="s2"><em>02</em>市场规模：15 万亿卢布的盘子，客单价在跌</h2>
+  <p class="deck">2026 年俄罗斯线上交易落在 15 万亿卢布量级，增速从 2025 年的 29.4% 回落到 14%—16%。盘子还在长，长的方向变了：订单增速跑在金额前面，客单价连续下移，增量主要来自低客单价品类和双都之外的区域。</p>
+
+  <h3 class="sub" id="s2-1">2026 年做到 15 万亿，增速回落到 14%—16%</h3>
+  <p>2024 年线上交易 10.19 万亿卢布，2025 年 13.19 万亿、同比 +29.4%。2026 年 АКИТ 给出 15.7 万亿、Data Insight 给出 15.0 万亿，中值 15.5 万亿，对应增速 14%—19%；前三季度实际完成 10.85 万亿、同比 +16.6%，全年落在 15 万亿量级没有悬念。</p>
+  <p>盘子内部，本土交易 12.74 万亿、占 96.6%，跨境 4,540 亿、占 3.4%。同期线下零售名义增速不到 8%，线上份额因此在消费降速的年份里继续抬升。</p>
+
+  <div class="chart">
+    <div class="ct">线上交易规模：三年从 10.19 万亿走到 15.5 万亿</div>
+    <div class="cs">单位：万亿卢布　｜　2026 年为两家机构预测的中值</div>
+    <svg viewBox="0 0 720 280" role="img" aria-label="俄罗斯线上交易规模柱状图">
+      <g stroke="#E2CDA8" stroke-width="1">
+        <line x1="70" y1="220" x2="690" y2="220"/>
+        <line x1="70" y1="164" x2="690" y2="164" stroke-dasharray="2 4"/>
+        <line x1="70" y1="108" x2="690" y2="108" stroke-dasharray="2 4"/>
+        <line x1="70" y1="52" x2="690" y2="52" stroke-dasharray="2 4"/>
+      </g>
+      <g fill="#A08165" font-size="10" text-anchor="end">
+        <text x="62" y="224">0</text><text x="62" y="168">6</text><text x="62" y="112">12</text><text x="62" y="56">18</text>
+      </g>
+      <rect x="140" y="124" width="110" height="96" fill="#8A6A55"/>
+      <rect x="320" y="96" width="110" height="124" fill="#5A3626"/>
+      <rect x="500" y="74" width="110" height="146" fill="#B4802E"/>
+      <g font-size="15" font-weight="600" fill="#2A1712" text-anchor="middle">
+        <text x="195" y="114">10.19</text><text x="375" y="86">13.19</text><text x="555" y="64">15.5</text>
+      </g>
+      <g font-size="11" fill="#4A332A" text-anchor="middle">
+        <text x="195" y="240">2024</text><text x="375" y="240">2025</text><text x="555" y="240">2026E</text>
+      </g>
+      <g font-size="10.5" fill="#A08165" text-anchor="middle">
+        <text x="375" y="262">+29.4%</text><text x="555" y="262">+14% 至 +19%</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：АКИТ、Data Insight、ECOMHUB。2026 年为 15.0 万亿与 15.7 万亿两个预测之间的中值。</div>
+  </div>
+  <p class="fignote"><b>图 6</b>　俄罗斯线上交易规模，2024—2026E。三年复合增速约 23%。</p>
+
+  <div class="tblwrap">
+  <table>
+    <caption><b>表 2</b>　线上交易的关键指标（金额单位：卢布）</caption>
+    <colgroup><col style="width:36%"><col style="width:32%"><col style="width:32%"></colgroup>
+    <thead><tr><th>指标</th><th class="num">2025</th><th class="num">2026（预测）</th></tr></thead>
+    <tbody>
+      <tr><td>线上交易额</td><td class="num">13.19 万亿</td><td class="num">15.0—15.7 万亿</td></tr>
+      <tr><td>同比增速</td><td class="num">+29.4%</td><td class="num">+14%—+19%</td></tr>
+      <tr><td>订单量</td><td class="num">—</td><td class="num">96 亿单</td></tr>
+      <tr><td>客单价</td><td class="num">—</td><td class="num">约 1,560 ₽</td></tr>
+      <tr><td>线上渗透率</td><td class="num">20.9%（上半年）</td><td class="num">21.6%（前三季度）</td></tr>
+      <tr><td>跨境占比</td><td class="num">3.4%</td><td class="num">3.4%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">数据来源：АКИТ、Data Insight、ECOMHUB。客单价按 15.0 万亿 ÷ 96 亿单估算；渗透率为线上交易额占社会消费品零售总额的比重。</p>
+
+  <h3 class="sub" id="s2-2">96 亿单，单量跑得比金额快</h3>
+  <p>Data Insight 预测 2026 年全年订单 96 亿单、同比 +16%，此前 3 月的预测是 100 亿单，11 月因四季度大促不及预期下调。订单与金额的增速差，是理解当下这个市场的关键：2026 年上半年单量 45.1 亿单、同比 +32%，同期 GMV 只增长 16.6%。</p>
+  <p>品类端的价格数据落在同一条曲线上：2025 年食品线上均价 649 卢布、同比 -16.9%，订单量 +44%；美容健康均价 3,097 卢布、-13.3%；配饰均价 1,858 卢布、-48.2%。同样的预算买到更多件，客单价被持续稀释，平台用补贴换频次。</p>
+
+  <h3 class="sub" id="s2-3">渗透率 21.6%，一年提升 1.3 个百分点</h3>
+  <p>线上交易占社会消费品零售总额 21.6%（2026 年前三季度），比 2025 年上半年的 20.9% 高 1.3 个百分点。渗透率的抬升已放缓到每年一个百分点的量级：线上对线下的替代进入后半程，接下来的份额增长要靠区域下沉和品类扩张，靠大盘自然渗透给不了。</p>
+
+  <div class="chart">
+    <div class="ct">线上渗透率：三次观测，一年提升 1.3 个百分点</div>
+    <div class="cs">单位：%　｜　线上交易额 ÷ 社会消费品零售总额</div>
+    <svg viewBox="0 0 720 240" role="img" aria-label="线上渗透率折线图">
+      <g stroke="#E2CDA8" stroke-width="1">
+        <line x1="90" y1="190" x2="660" y2="190"/>
+        <line x1="90" y1="140" x2="660" y2="140" stroke-dasharray="2 4"/>
+        <line x1="90" y1="90" x2="660" y2="90" stroke-dasharray="2 4"/>
+        <line x1="90" y1="40" x2="660" y2="40" stroke-dasharray="2 4"/>
+      </g>
+      <g fill="#A08165" font-size="10" text-anchor="end">
+        <text x="80" y="194">18</text><text x="80" y="144">20</text><text x="80" y="94">22</text><text x="80" y="44">24</text>
+      </g>
+      <polyline points="180,117.5 390,85 600,100" fill="none" stroke="#2A1712" stroke-width="2"/>
+      <g fill="#B4802E">
+        <circle cx="180" cy="117.5" r="5"/>
+        <circle cx="390" cy="85" r="5"/>
+        <circle cx="600" cy="100" r="5"/>
+      </g>
+      <g font-size="17" font-weight="600" fill="#2A1712" text-anchor="middle">
+        <text x="180" y="100">20.9</text>
+        <text x="390" y="67">22.2</text>
+        <text x="600" y="82">21.6</text>
+      </g>
+      <g font-size="11" fill="#4A332A" text-anchor="middle">
+        <text x="180" y="216">2025 上半年</text>
+        <text x="390" y="216">2026 上半年</text>
+        <text x="600" y="216">2026 前三季度</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：АКИТ 2026 年半年报、前三季度通报。</div>
+  </div>
+  <p class="fignote"><b>图 7</b>　线上渗透率：2025 年上半年 20.9%，2026 年上半年 22.2%，前三季度 21.6%。口径为线上交易额占社会消费品零售总额的比重。</p>
+
+  <h3 class="sub" id="s2-4">跨境只占 3.4%，却要承担全部税制冲击</h3>
+  <p>2026 年前 9 个月跨境交易 3,743 亿卢布，占大盘 3.4%，与 2025 年的 4,540 亿（3.44%）基本持平；年化约 4,990 亿，同比 +10%，慢于本土的 16.6%。这是平台统计口径，只含平台上的跨境零售订单。</p>
+  <p>若按 Data Insight 的"零售在线进口"口径（包裹进口，含独立站与社交电商渠道），2025 年 3,668 亿卢布、2.746 亿单，2026 年预计 6,500 亿（+77%）、5.3 亿单（+93%），2027 年 0.98 万亿不含税（+51%）、8.6 亿单（+62%）。这个口径比平台统计更宽，规模也更大。</p>
+
+  <figure>
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QTjgb5uwpoYtjMxe2gkc2WbUnDe" alt="Wildberries 物流枢纽鸟瞰">
+    <figcaption><b>图 8</b>　跨境包裹进入俄境后的第一站是平台仓与前置仓。2026 年 7—9 月，俄罗斯主要平台仓库遭遇 25 次以上无人机袭击，非食品类线上损失相当于年营业额的 2.7%。图片来源：公开报道。</figcaption>
+  </figure>
+
+  <p>跨境是大盘里最小、政策敏感度最高的一块：3.4% 的交易额，承担 2027 年全部税制变动的冲击。税负抬升之后，跨境的优势从"税率套利"转为"品类选择 + 合规效率"——同样交 22%，谁的客单价高、佣金低、体积小，谁还能剩下利润。</p>
+
+  <h3 class="sub" id="s2-5">八成交易额发生在双都之外</h3>
+  <p>2026 年前 9 个月，莫斯科占线上交易 15.1%（1.6 万亿卢布）、圣彼得堡 5.7%（6,230 亿卢布），合计 20.8%；其余近 80% 分布在联邦主体。莫斯科的份额已从 2020 年的近 25% 降至 2025 年的 16.5%。</p>
+  <p>下沉来自履约网络的成熟：平台把自提点铺到 26 万个商业网点（含邮政体系约 31 万），区域市场的最后一公里成本被摊薄，区域订单才具备经济性。对卖家而言，<b>选品可以全国统一，库存必须区域前置</b>——把货全部压在莫斯科仓，等于放弃 80% 的市场。</p>
+
+  <!-- ===== 03 ===== -->
+  <h2 class="sec" id="s3"><em>03</em>平台格局：双寡头仍在扩张，但一家在失血</h2>
+  <p class="deck">2026 年俄罗斯电商平台的集中度继续上升，但内部结构发生了明显位移：Wildberries 的流量与卖家营收同步下滑，Ozon 承接了迁移需求。</p>
+
+  <h3 class="sub">77% 的合计份额背后，斜率已经放缓</h3>
+  <p>Эйлер 预测 2026 年 Wildberries 与 Ozon 合计占线上交易 77%（45% + 32%），Infoline 给出的数字是 35% + 28%，两家机构的分母不同，方向一致：集中度继续上升，年度扩张斜率从 11 个百分点放缓至 5 个百分点。按两家自报的 2025 年 GMV 复核：6.1 万亿 + 4.163 万亿 = 10.26 万亿，占 2025 年大盘 13.19 万亿的 77.8%，与协会口径吻合；2026 年分母扩大到 15 万亿以上、两家增速放缓，比值大致落在 73%—77%。</p>
+
+  <div class="chart">
+    <div class="ct">2026 年线上交易平台份额</div>
+    <div class="cs">Эйлер 预测口径　｜　合计 77%</div>
+    <svg viewBox="0 0 720 150" role="img" aria-label="平台份额堆叠图">
+      <rect x="40" y="40" width="306" height="46" fill="#2A1712"/>
+      <rect x="346" y="40" width="218" height="46" fill="#B4802E"/>
+      <rect x="564" y="40" width="116" height="46" fill="#D8BE93"/>
+      <g font-size="15" font-weight="600" fill="#fff" text-anchor="middle">
+        <text x="193" y="70">Wildberries 45%</text>
+        <text x="455" y="70">Ozon 32%</text>
+      </g>
+      <g font-size="12" fill="#4A332A" text-anchor="middle">
+        <text x="622" y="70">其他 23%</text>
+      </g>
+      <g font-size="11.5" fill="#A08165">
+        <text x="40" y="112">2025 年合计 72%　→　2026 年 77%</text>
+        <text x="40" y="132">年度扩张斜率：11 个百分点（2025）→ 5 个百分点（2026）</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：Эйлер、Infoline、行业媒体。</div>
+  </div>
+  <p class="fignote"><b>图 9</b>　2026 年线上交易平台份额：Wildberries 45%、Ozon 32%，两家合计 77%；"其他"含 Yandex Market、Megamarket 与独立站。</p>
+
+  <h3 class="sub">同一门生意，两种风险</h3>
+  <p>Wildberries 2025 年 GMV 6.1 万亿卢布（+49%），净实现销售额 4.04 万亿（+25%）；Ozon 2025 年 GMV 4.163 万亿（+45%），净实现 3.57 万亿（+42%）。2026 年走势出现分叉：按 8 月 23 日—9 月 21 日的统计窗口，Wildberries 卖家营收 2,907 亿卢布、同比 -17%，Ozon 同期 +23%；二季度 Ozon GMV 1.31 万亿（+37%）、营收 3,342 亿（+47%）。</p>
+
+  <div class="chart">
+    <div class="ct">2026 年 9 月卖家营收同比：一个在失血，一个在承接</div>
+    <div class="cs">同比变化　｜　统计窗口 8 月 23 日—9 月 21 日</div>
+    <svg viewBox="0 0 720 210" role="img" aria-label="两家平台卖家营收同比">
+      <g stroke="#E2CDA8" stroke-width="1">
+        <line x1="160" y1="36" x2="160" y2="170" stroke-dasharray="2 4"/>
+        <line x1="260" y1="36" x2="260" y2="170" stroke-dasharray="2 4"/>
+        <line x1="460" y1="36" x2="460" y2="170" stroke-dasharray="2 4"/>
+        <line x1="560" y1="36" x2="560" y2="170" stroke-dasharray="2 4"/>
+      </g>
+      <line x1="360" y1="36" x2="360" y2="170" stroke="#D8BE93"/>
+      <rect x="190" y="48" width="170" height="36" fill="#B3231C"/>
+      <rect x="360" y="112" width="230" height="36" fill="#5F6B3F"/>
+      <g font-size="14" font-weight="600" fill="#fff">
+        <text x="350" y="72" text-anchor="end">−17%</text>
+        <text x="372" y="136">+23%</text>
+      </g>
+      <g font-size="12" fill="#4A332A" text-anchor="end">
+        <text x="176" y="72">Wildberries</text>
+        <text x="176" y="136">Ozon</text>
+      </g>
+      <g font-size="10.5" fill="#A08165" text-anchor="middle">
+        <text x="160" y="190">−20</text><text x="260" y="190">−10</text><text x="360" y="190">0</text><text x="460" y="190">+10</text><text x="560" y="190">+20</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：平台财报、vc.ru、ECOMHUB。</div>
+  </div>
+  <p class="fignote"><b>图 10</b>　同期两家都在压缩补贴，价格弹性已经打到极限；Wildberries 的营收下滑来自流量迁移。</p>
+
+  <p>买家迁移由系统性因素推动：2026 年 7—9 月，俄罗斯主要平台仓库遭遇 25 次以上无人机袭击，大量卖家库存被毁，Data Insight 估算非食品类线上损失相当于年营业额的 2.7%、市场整体 0.6%—0.8%，并把全年增速预期削去 2.5 个百分点。Wildberries 一侧的仓储修复进度慢于 Ozon，伴随强制 FBS 化（8 月底 FBS 占比从 6 月的 55.1% 升至 97.4%）与近乎每周的费率调整，卖家成本与运营负担同步上升。</p>
+
+  <p>大卖家的行为最直接地反映了这一点：据 Меркатус 对 3,000 家卖家的追踪，双平台销售分成从 1 月的 Wildberries 57.5% / Ozon 42.5%，变为 8 月的 41.2% / 58.8%。Data Insight 估计约 30% 的流失需求被取消而未转移，其余流向 Ozon 与线下零售。</p>
+
+  <div class="grid2">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZVypbm5ScoFoaKxPtd2ct8fLnWh" alt="Wildberries 仓库外观与货车">
+      <figcaption><b>图 11</b>　Wildberries 区域仓的装卸区。强制 FBS 化之后，卖家自管仓的比例从 45% 升至 97.4%。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Tk7ubY7jIoO62xxwyfuct916nqh" alt="Wildberries 仓库货架内部">
+      <figcaption><b>图 12</b>　多层货架与高位存储。仓储停摆一天，等于区域内数千个 SKU 同时断货。</figcaption>
+    </figure>
+  </div>
+
+  <div class="tblwrap">
+  <table><caption><b>表 3</b>　两大平台的七个关键维度</caption>
+    <colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+    <thead><tr><th>维度</th><th>Wildberries（РВБ）</th><th>Ozon</th></tr></thead>
+    <tbody>
+      <tr><td>2025 年 GMV</td><td>6.1 万亿卢布（+49%）</td><td>4.163 万亿卢布（+45%）</td></tr>
+      <tr><td>2026 年走势</td><td>9 月卖家营收 <span class="down">-17%</span>，份额向 Ozon 迁移</td><td>二季度 GMV <span class="up">+37%</span>、营收 <span class="up">+47%</span>；三季度订单约 12 亿（+76%）</td></tr>
+      <tr><td>2026 年市占率（Эйлер）</td><td>45%</td><td>32%</td></tr>
+      <tr><td>买家与频次</td><td>月均约 6 单</td><td>6,920 万活跃买家（+14%），月均约 7 单</td></tr>
+      <tr><td>卖家规模</td><td>全俄平台卖家约 100 万</td><td>35 万以上（2025 年三季度，+62%），跨境卖家占 24%</td></tr>
+      <tr><td>履约结构</td><td>8 月底 FBS 占比 97.4%，仓储修复滞后</td><td>在俄 10 个以上前置仓，合作承运商 76 家以上</td></tr>
+      <tr><td>对华卖家政策</td><td>2026 年 7 月 22 日对中国卖家平均上调 10% 佣金</td><td>中文后台，2025 年 2 月 11 日起取消跨境新卖家保证金</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">数据来源：平台财报、Forbes、Эйлер、Data Insight、行业媒体。</p>
+
+  <h3 class="sub">费率：本土 24.5%—55%，跨境 1%—12%</h3>
+  <p>两个平台的本土店采用"类目佣金 + 履约费 + 收单费"三段计价，部分平台还对低价商品设阶梯加价。2026 年公开费率区间如下。</p>
+
+  <div class="tblwrap">
+  <table><caption><b>表 4</b>　主要类目佣金率对照（2026 年公开区间）</caption>
+    <colgroup><col style="width:28%"><col style="width:24%"><col style="width:24%"><col style="width:24%"></colgroup>
+    <thead><tr><th>类目</th><th class="num">Ozon 本土（RF）</th><th class="num">Wildberries 本土</th><th class="num">Ozon Global 跨境</th></tr></thead>
+    <tbody>
+      <tr><td>服装</td><td class="num">52.0%</td><td class="num">37.5% / 42.0%</td><td class="num">12%（≤1,500 ₽）/ 20.5%（&gt;1,500 ₽）</td></tr>
+      <tr><td>鞋靴</td><td class="num">52.0%</td><td class="num">39.5% / 44.0%</td><td class="num">7.0% / 7.5%</td></tr>
+      <tr><td>儿童玩具</td><td class="num">52.0%</td><td class="num">26.5%—37.5%</td><td class="num">8.25% / 8.75%</td></tr>
+      <tr><td>美妆个护</td><td class="num">52.0%</td><td class="num">29.5%—41.5%</td><td class="num">7.5%—8.0%</td></tr>
+      <tr><td>餐具厨具家居</td><td class="num">52.0%</td><td class="num">24.5%—38.5%</td><td class="num">8.5%—9.5%</td></tr>
+      <tr><td>汽车用品</td><td class="num">47.0%</td><td class="num">35.5%</td><td class="num">8.0%</td></tr>
+      <tr><td>五金工具</td><td class="num">51.0%</td><td class="num">30.5%</td><td class="num">7.5%—8.0%</td></tr>
+      <tr><td>宠物用品</td><td class="num">阶梯高佣金</td><td class="num">阶梯高佣金</td><td class="num">5.0%—6.5%</td></tr>
+      <tr><td>内衣与成人用品</td><td class="num">阶梯高佣金</td><td class="num">阶梯高佣金</td><td class="num">10.0%—10.75%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">斜杠前后分别为 FBO/FBS 费率，或不同成交价段的费率。数据来源：平台卖家后台费率、Tochka Bank 类目佣金统计。</p>
+
+  <p>三层价格结构需要讲清楚。跨境佣金极低（1%—12%），本土佣金极高（24.5%—55%），差额在 40 个百分点以上——过去三年跨境卖家能靠低价铺货跑通，靠的就是这 40 个百分点的佣金差。2027 年 22% 增值税落地后，这部分佣金红利将被税负吃掉大半，但 40 个百分点的佣金差不会消失，跨境的相对优势只是从"压倒性"变为"条件性"。</p>
+  <p>此外还有几项容易漏算的固定成本：Ozon Premium 月费 24,990 卢布叠加 2.5% 订单扣费，"Звёздные товары" 标签另加 0.5%；自提点滞留费 12 卢布/件/天起；Ozon 银行提现 2.5%—3.39%。这些在日均百单以下时占比不可忽略。</p>
+
+  <div class="grid2">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XJjQbazqDoqfQGxtW0GcrUobnOh" alt="Ozon 自提点门面">
+      <figcaption><b>图 13</b>　圣彼得堡的一处 Ozon 自提点。全俄商业自提点约 26 万个，含邮政体系约 31 万个。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SyVqb4ckqoB5qXxGI7CcD84rnjY" alt="Ozon 智能快递柜">
+      <figcaption><b>图 14</b>　Ozon 智能柜。无人化自提把单件末端成本压到 15 卢布量级，是低价商品唯一跑得通的履约方式。</figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sub">中国卖家：24% 的跨境占比与三个真实短板</h3>
+  <p>Ozon 跨境卖家已占其卖家总数 24%，2026 年中国区 GMV 目标翻倍；平台在哈尔滨、东莞、霍尔果斯等地布局 10 个以上前置仓，把跨境时效压到 7—10 天。Wildberries 则从 2026 年 7 月 22 日起对中国卖家平均上调 10% 佣金，同时对俄本土卖家同步调整——这是全平台货币化率提升的一部分，对俄本土卖家同步执行。</p>
+  <p>中国卖家的短板也很清楚，短期补不上：一是合规能力，诚实标签、EAC 认证、俄语标签与说明书的本土化，多数中小卖家仍靠第三方代办；二是本地退货处理，退货率 8%—15% 的类目里，退件无法二次销售就等于直接亏损；三是品牌资产，平台侧的搜索排序与流量分配规则持续调整（据行业报道，同款低价商品的排序权重在下降），纯低价策略的流量红利正在消失。</p>
+
+  <!-- ===== 04 ===== -->
+  <h2 class="sec" id="s4"><em>04</em>消费者：高频、比价、在自提点验货</h2>
+  <p class="deck">俄罗斯电商消费者的行为模式在 2024—2026 年发生了三个变化：购买频次上升而客单价下降、平台内搜索取代搜索引擎、自提点成为验货与退货的物理界面。</p>
+
+  <h3 class="sub">七成以上的线上消费发生在平台内</h3>
+  <p>俄罗斯 80% 的人口为电商月活用户，70% 以上的线上消费通过平台完成。MTS AdTech 的调研显示，消费者月均下单频次为 Ozon 约 7 单、Wildberries 约 6 单、Yandex Market 约 4 单——高频意味着商品卡曝光机会多，也意味着单次决策时间极短，主图、价格带、评价数与配送时效四项基本决定点击。</p>
+  <p>价格敏感度在数据上极为明确：2025 年食品线上均价下降 16.9% 的同时订单量增长 44%，配饰均价下降 48.2%。消费者仍在买，只是在同等预算下买得更多、更便宜。这解释了为什么 2026 年平台侧的补贴收缩会直接导致 Wildberries 卖家营收缩水 17%——补贴本身就是需求的一部分。</p>
+
+  <div class="grid3">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AydjbGvHiojPimxtIgycnyI8nkg" alt="消费者在自提点取包裹">
+      <figcaption><b>图 15</b>　自提点取货。冬季是履约压力最大的季节，也是退货率最高的季节。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OHSnbFrTboNqxSxetw0cxhUEnlc" alt="Ozon 自提点柜台内部">
+      <figcaption><b>图 16</b>　柜台内部。验货在门店端完成，货损与错发的争议在这里被拦截。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RiMtbVCS4oQBx6xLkKscRjPanRh" alt="俄罗斯连锁超市冷柜区">
+      <figcaption><b>图 17</b>　连锁超市的冷柜区。线上食品的均价下降，部分需求是从线下转移而来。</figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sub">自提点是履约基础设施，也是信任机制</h3>
+  <p>全俄商业自提点约 26 万个，含邮政体系约 31 万个；暗店（dark store）3,500 家以上，21.1 万家线下门店接入平台自提。自提点密度决定了"次日达"能否成立，也决定了退货成本——消费者在自提点当场拆包验货，货损与错发的争议在门店端就被拦截，这对跨境卖家是利好（减少跨境的逆向物流），对本土卖家则意味着更高的包装标准。</p>
+  <p>但自提点也是成本项。超过免费保管期后按 12 卢布/件/天计费，在低价商品上会迅速侵蚀毛利：一件 500 卢布的饰品滞留 10 天，滞留费就吃掉 24% 的收入。选品时应把"是否容易被滞留"（大件、需试穿、季节性商品）作为一项筛选条件。</p>
+
+  <div class="stats">
+    <div class="stat"><div class="n">26<small>万</small></div><div class="l">商业自提点，含邮政约 31 万</div></div>
+    <div class="stat"><div class="n">3,500<small>+</small></div><div class="l">暗店（dark store）数量</div></div>
+    <div class="stat"><div class="n">12<small>₽/天</small></div><div class="l">超期滞留费，按件计</div></div>
+    <div class="stat"><div class="n">70<small>%+</small></div><div class="l">线上消费经平台完成</div></div>
+  </div>
+
+  <h3 class="sub">中国商品的差评集中在四个可修复的点</h3>
+  <p>平台评价里的负面反馈高度集中，多数与产品本身无关：尺码与版型不符（服装鞋靴类占比最高）、俄语说明书与标签缺失、包装在长途运输中压溃、与图片色差明显。前两项属于合规与本地化问题，后两项属于供应链与包装工程问题，四类都可以通过流程改造解决，而不是靠换供应商。</p>
+  <p>评价体系本身也有权重：平台把评价数、评分、退货率纳入搜索排序，"新品冷启动"实际上是在用广告费买前 50 条真实评价。这笔预算在测算单品经济性时必须计入，通常占首月 GMV 的 8%—15%。</p>
+
+  <div class="grid2">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QNQ6bVrIXoXVpQxamnHcYlxwnze" alt="俄罗斯超市货架通道">
+      <figcaption><b>图 18</b>　莫斯科的超市通道。线下零售仍是价格锚点，线上定价必须参照同款线下价。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WCcYbz4QuoT7L3xzrTNcYdK5nRb" alt="超市促销堆头">
+      <figcaption><b>图 19</b>　促销堆头与黄色价签。折扣文化已经渗透到平台促销日历，11.11 与黑五相当于线上版的堆头。</figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sub">备货节奏跟着节庆走</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 5</b>　全年七个备货窗口</caption>
+    <colgroup><col style="width:16%"><col style="width:32%"><col style="width:52%"></colgroup>
+    <thead><tr><th>时间窗</th><th>节点</th><th>备货提示</th></tr></thead>
+    <tbody>
+      <tr><td>1 月上旬</td><td>东正教圣诞节（1 月 7 日）与新年余温</td><td>礼品、家居装饰清仓；1 月是全年最低谷</td></tr>
+      <tr><td>2 月下旬</td><td>祖国保卫者日（2 月 23 日）</td><td>男性个护、工具、汽配，提前 25 天入仓</td></tr>
+      <tr><td>3 月上旬</td><td>国际妇女节（3 月 8 日）</td><td>美妆、饰品、鲜花替代品，全年第一个高峰</td></tr>
+      <tr><td>4—5 月</td><td>达恰季开启、胜利日（5 月 9 日）</td><td>园艺工具、户外、烧烤，4 月中旬必须到仓</td></tr>
+      <tr><td>8—9 月</td><td>开学季</td><td>文具、书包、童装，7 月底前完成铺货</td></tr>
+      <tr><td>11 月</td><td>11.11 与黑五</td><td>全年最大单量，10 月 20 日前必须入仓</td></tr>
+      <tr><td>12 月</td><td>新年礼品季</td><td>礼品包装、玩具、小家电，11 月中旬截单</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>备货节奏的约束来自跨境时效：海运 35—45 天、铁路 20—25 天、空运 7—12 天。以 11.11 为例，若走海运，最迟 9 月中旬必须发货；若走空运，10 月上旬仍可补救，但空运成本会吃掉大部分毛利。建议把全年 60% 的备货放在海运、30% 放铁路、10% 留空运应急，并按节庆窗口倒排。</p>
+
+  <!-- ===== 05 ===== -->
+  <h2 class="sec" id="s5"><em>05</em>品类结构：家居登顶，宠物与手工加速</h2>
+  <p class="deck">2026 年前 9 个月的品类结构出现历史性更替：家具与家居用品以 15.7% 的份额超过食品（14.7%），成为第一大品类。家居登顶来自食品增速放缓与家居稳健增长的交汇。</p>
+
+  <h3 class="sub">前四大品类占 58.5%，格局已经稳定</h3>
+
+  <div class="chart">
+    <div class="ct">2026 年前 9 个月品类份额</div>
+    <div class="cs">占线上交易总额比重　｜　АКИТ 口径</div>
+    <svg viewBox="0 0 720 260" role="img" aria-label="品类份额条形图">
+      <g font-size="11.5" fill="#4A332A">
+        <text x="0" y="28">家具与家居</text><text x="0" y="66">食品</text><text x="0" y="104">服装鞋靴</text><text x="0" y="142">数码与家电</text><text x="0" y="180">美容与健康</text>
+      </g>
+      <g>
+        <rect x="120" y="16" width="368" height="16" fill="#2A1712"/>
+        <rect x="120" y="54" width="345" height="16" fill="#5A3626"/>
+        <rect x="120" y="92" width="345" height="16" fill="#5A3626"/>
+        <rect x="120" y="130" width="312" height="16" fill="#8A6A55"/>
+        <rect x="120" y="168" width="152" height="16" fill="#8A6A55"/>
+      </g>
+      <g font-size="12" font-weight="600" fill="#2A1712">
+        <text x="498" y="29">15.7%</text><text x="475" y="67">14.7%</text><text x="475" y="105">14.7%</text><text x="442" y="143">13.3%</text><text x="282" y="181">6.5%</text>
+      </g>
+      <g font-size="10.5" fill="#A08165">
+        <text x="498" y="42">1.71 万亿 ₽</text><text x="475" y="80">1.599 万亿 ₽</text><text x="475" y="118">1.596 万亿 ₽</text><text x="442" y="156">1.45 万亿 ₽</text><text x="282" y="194">7,060 亿 ₽</text>
+      </g>
+    </svg>
+    <div class="src">数据来源：АКИТ 2026 年前 9 个月通报。</div>
+  </div>
+  <p class="fignote"><b>图 20</b>　前四大品类合计占 58.5%，家具与家居以 15.7% 首次登顶。</p>
+
+  <div class="tblwrap">
+  <table>
+    <caption><b>表 6</b>　品类结构与增速（2025 与 2026 年前 9 个月）</caption>
+    <colgroup><col style="width:20%"><col style="width:13%"><col style="width:13%"><col style="width:15%"><col style="width:17%"><col style="width:11%"><col style="width:11%"></colgroup>
+    <thead><tr><th>品类</th><th class="num">2025 份额</th><th class="num">2025 同比</th><th class="num">2025 客单价</th><th class="num">2026 金额</th><th class="num">2026 份额</th><th class="num">2026 同比</th></tr></thead>
+    <tbody>
+      <tr><td>家具与家居</td><td class="num">15.6%</td><td class="num">+35%</td><td class="num">1,994 ₽</td><td class="num">1.71 万亿</td><td class="num">15.7%</td><td class="num">约 +18%</td></tr>
+      <tr><td>食品</td><td class="num">18.8%</td><td class="num">+42%</td><td class="num">649 ₽</td><td class="num">1.599 万亿</td><td class="num">14.7%</td><td class="num">+11.6%</td></tr>
+      <tr><td>服装鞋靴</td><td class="num">13.6%</td><td class="num">+23%</td><td class="num">—</td><td class="num">1.596 万亿</td><td class="num">14.7%</td><td class="num">—</td></tr>
+      <tr><td>数码与家电</td><td class="num">13.0%</td><td class="num">+17%</td><td class="num">—</td><td class="num">1.45 万亿</td><td class="num">13.3%</td><td class="num">约 +18%</td></tr>
+      <tr><td>美容与健康</td><td class="num">—</td><td class="num">+2%</td><td class="num">3,097 ₽</td><td class="num">7,060 亿</td><td class="num">6.5%</td><td class="num">约 +18%</td></tr>
+      <tr><td>汽车用品</td><td class="num">6.9%</td><td class="num">+28%</td><td class="num">3,345 ₽</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+      <tr><td>数字商品</td><td class="num">—</td><td class="num">+55%</td><td class="num">455 ₽</td><td class="num">—</td><td class="num">—</td><td class="num">+38.6%</td></tr>
+      <tr><td>药房与医药</td><td class="num">—</td><td class="num">+43%</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">+33.0%</td></tr>
+      <tr><td>宠物用品</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">+26.8%</td></tr>
+      <tr><td>手工创意</td><td class="num">—</td><td class="num">-12%</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">+23.9%</td></tr>
+      <tr><td>工具与园艺</td><td class="num">—</td><td class="num">+54%</td><td class="num">2,127 ₽</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">注：2025 年与 2026 年的金额基数不同，份额与同比增速可直接比较。数据来源：АКИТ。</p>
+
+  <p>三点判断。第一，食品的份额下降是结构性的：2026 年增速仅 11.6%，低于大盘 16.6%，说明生鲜与日用食品的线上化率已接近平台补贴能力的上限。第二，家居的增长来自替换需求而非新增需求，该品类 2025 年客单价为 1,994 卢布（当年同比 +12.3%），绝对值低、以收纳装饰厨具等小件为主，驱动它的是"小件家居"。第三，服装仍是体量最大的非标品类，1.596 万亿的规模与 14.7% 的份额，使其成为跨境卖家最容易切入、也最容易陷入价格战的战场。</p>
+
+  <h3 class="sub">增速榜给出的机会排序</h3>
+  <p>2026 年前 9 个月增速最快的是数字商品（+38.6%）、药房医药（+33.0%）、宠物用品（+26.8%）、手工创意（+23.9%），均显著高于大盘 16.6%。四者的共同点是低客单价、高频次、强内容属性——靠商品卡与短视频、测评内容驱动。</p>
+  <p>对照 2025 年的增速榜可以看到趋势的延续性：工具园艺 +54%、数字商品 +55%、食品医药 +43%、运动户外 +32%、儿童用品 +16%，而手工创意当年为 -12%、2026 年转为 +23.9%。手工创意从负增长转正。它意味着俄罗斯消费者在收入增速回落后，把支出从"成品"转向"半成品与体验"。</p>
+
+  <div class="grid3">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BrNNbK3ENoJfEIxks6HcFE9Jngg" alt="宠物用品货架">
+      <figcaption><b>图 21</b>　宠物食品与用品货架。宠物类目增速 +26.8%，跨境佣金仅 5%—6.5%。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/K26sbnSk5oj1PmxVuAKcjIVmnls" alt="达恰院子里修剪草坪">
+      <figcaption><b>图 22</b>　达恰院子的除草作业。约六成大城市的俄罗斯家庭拥有达恰，园艺工具是强季节刚需。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SRDBbrB3moDGuPxqbsmcoSlFnxg" alt="达恰温室大棚">
+      <figcaption><b>图 23</b>　温室大棚。园艺的复购来自耗材与替换件。</figcaption>
+    </figure>
+  </div>
+
+  <h3 class="sub">机会矩阵：增速与竞争度的二维定位</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 7</b>　品类机会矩阵</caption>
+    <colgroup><col style="width:18%"><col style="width:32%"><col style="width:26%"><col style="width:24%"></colgroup>
+    <thead><tr><th>象限</th><th>品类</th><th>特征</th><th>策略</th></tr></thead>
+    <tbody>
+      <tr><td><b>高增速 / 低竞争</b></td><td>宠物用品、手工创意、园艺五金、汽车易损件</td><td>增速 20% 以上，本土供给不足，跨境占比高</td><td>优先进入，做深 SKU 宽度</td></tr>
+      <tr><td>高增速 / 高竞争</td><td>家居收纳、小家电、美妆工具</td><td>增速 18% 左右，价格战已开始</td><td>以差异化外观与套装组合切入</td></tr>
+      <tr><td>低增速 / 高体量</td><td>食品、服装鞋靴</td><td>体量大但增速低于大盘，合规门槛高</td><td>服装做细分风格，食品基本不碰</td></tr>
+      <tr><td>低增速 / 高壁垒</td><td>数码家电、儿童玩具</td><td>认证与售后成本高，退货率高</td><td>只做配件与耗材，不做整机</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 class="sub">十个品类的优先级</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 8</b>　品类优先级：S 级为 2027 年仍可规模化，C 级仅建议以配件形式参与</caption>
+    <colgroup><col style="width:7%"><col style="width:24%"><col style="width:38%"><col style="width:31%"></colgroup>
+    <thead><tr><th>级别</th><th>品类</th><th>核心依据</th><th>主要风险</th></tr></thead>
+    <tbody>
+      <tr><td><b>S</b></td><td>宠物用品（非食品）</td><td>增速 +26.8%，跨境佣金 5.0%—6.5%，轻小件为主</td><td>俄语规格说明、材质安全</td></tr>
+      <tr><td><b>S</b></td><td>手工创意与 DIY 材料</td><td>增速 +23.9%，内容驱动，本土供给弱</td><td>SKU 极碎，库存管理难</td></tr>
+      <tr><td><b>S</b></td><td>汽车易损件与内饰</td><td>HS 87 出口 +64.2%，中国供应链优势明显</td><td>车型适配、退货鉴定</td></tr>
+      <tr><td>A</td><td>家居收纳与小件家居</td><td>第一大品类（15.7%），2025 年客单价 1,994 卢布，跨境佣金 8.5%—9.5%</td><td>体积重、压溃破损</td></tr>
+      <tr><td>A</td><td>园艺与户外工具</td><td>达恰季刚需，2025 年增速 +54%</td><td>强季节性，滞销风险</td></tr>
+      <tr><td>A</td><td>美妆工具与个护小件</td><td>佣金 7.5%—8.0%，复购高</td><td>成分宣称合规</td></tr>
+      <tr><td>B</td><td>服装配饰（细分风格）</td><td>体量最大，但价格战激烈</td><td>尺码退货率、诚实标签</td></tr>
+      <tr><td>B</td><td>3C 配件与耗材</td><td>避开整机认证，毛利尚可</td><td>兼容性投诉</td></tr>
+      <tr><td>C</td><td>儿童玩具</td><td>增速 +16%，但 EAC 与标识双重门槛</td><td>2027 年 3 月起禁售未标识库存</td></tr>
+      <tr><td>C</td><td>大家电与家具</td><td>物流与售后成本不可控</td><td>退货、安装、保修</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- ===== 06 ===== -->
+  <h2 class="sec" id="s6"><em>06</em>2027 年制度变局：增值税、强制标识、认证三道闸门</h2>
+  <p class="deck">2027 年三套制度同时收口：跨境增值税、商品诚实标识、EAC 合规。三者叠加之后，一部分卖家会被挤出市场，另一部分会获得结构性优势——分水岭在于是否提前把合规成本计入定价。</p>
+
+  <figure>
+    <img class="cool" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AmTNbxKGzoUZKuxesUVc7Z1WnRf" alt="包裹穿过三道闸门的概念插画">
+    <figcaption><b>图 24</b>　三道闸门：增值税、诚实标识、EAC 认证。每一道都有独立的截止日与查验方式，但共用同一份 SKU 档案。</figcaption>
+  </figure>
+
+  <h3 class="sub">22% 增值税：法律文本、生效条件与计算基数</h3>
+  <p>2026 年 11 月 30 日签署的第 363-ФЗ 号联邦法律，在《税法典》新增第 174.4 条，对跨境电商商品征收增值税。该税率的来源是增值税标准税率自 2026 年起由 20% 上调至 22%，跨境包裹适用标准税率、不适用 10% 优惠档。核心规则：</p>
+  <ul class="pts">
+    <li><b>适用范围：</b>200 欧元以下且 31 公斤以下的个人用品类包裹，按 22% 征收，不适用儿童商品、食品、图书的 10% 优惠税率。</li>
+    <li><b>纳税人：</b>通过平台销售的外国卖家与平台自身，二者均为增值税代扣代缴义务人；未在俄登记的外国卖家，由平台代扣。</li>
+    <li><b>计算基数：</b>消费者实付金额（含商品价与平台服务费），不含运费；无进项抵扣。</li>
+    <li><b>申报缴纳：</b>在俄联邦税务局登记，按季申报（次季首月 25 日前申报、28 日前缴纳）。</li>
+    <li><b>200 欧元以上：</b>进口关税由"超额部分征 15%"改为全额货值征 5%（最低 1 欧元/公斤），叠加 22% 增值税后，两项税额合计约当货值的 28.1%（1.05×1.22−1），约当含税售价的 21.9%。</li>
+    <li><b>退货处理：</b>已缴增值税不予退还，只能结转下期抵扣。</li>
+  </ul>
+  <p>生效条件有两个附加条款：法律公布 30 日后生效，但不早于 2027 年 1 月 1 日，也不早于欧亚经济联盟海关法典相关议定书在俄生效。理论上存在延后可能，企业按 2027 年 1 月 1 日执行做预算。</p>
+  <p>对定价的直接影响可以量化。以 7,000 卢布的耳机为例，含税价不变时，不含税收入从 7,000 降至 5,737.7 卢布，增值税 1,262.3 卢布，占 GMV 的 18.03%。若保持原毛利水平，终端零售价需上调约 22%，而这在 2026 年的价格弹性下几乎不可能实现——22% 因此落在利润率上，转不到售价里。</p>
+
+  <h3 class="sub">诚实标识：四类商品的时间表已经确定</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 9</b>　诚实标签（Честный знак）强制时间表</caption>
+    <colgroup><col style="width:18%"><col style="width:30%"><col style="width:52%"></colgroup>
+    <thead><tr><th>商品类别</th><th>法律依据</th><th>关键节点</th></tr></thead>
+    <tbody>
+      <tr><td>服装与内衣</td><td>欧亚五国 DataMatrix 互认（2026 年 1 月起）</td><td>2026 年 3 月 1 日新增防护工装、皮带、手套；跨境包裹同样适用</td></tr>
+      <tr><td>化妆品与香氛</td><td>第 1681/2024 号、808/2025 号政府令</td><td>分阶段强制，跨境与本土同标准</td></tr>
+      <tr><td>无线电电子与照明</td><td>第 1954 号政府令及第 202/577 号修订</td><td>2026 年 5 月 1 日启动打标；10 月 1 日平台拦截；12 月 1 日禁售；2027 年 3 月 1 日起收银端核销</td></tr>
+      <tr><td>儿童玩具</td><td>第 819 号政府令及第 1116 号延期令</td><td>强制标识自 2025 年 9 月 1 日起；此前生产的库存可补标至 <b>2027 年 2 月 28 日</b>，<b>2027 年 3 月 1 日起禁售未标识库存</b>并启动收银端核销与 УПД 电子流转；标识成本 0.61 卢布/码（0.50 卢布不含税 + 22% 增值税）</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="grid2">
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T175buP4uobuxSxID9icO6wBnIf" alt="工人给纸箱贴标">
+      <figcaption><b>图 25</b>　贴标作业。诚实标签要求单品级 DataMatrix 码，跨境包裹不再有"先卖后补"的空间。</figcaption>
+    </figure>
+    <figure>
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QC9wb6t3KofMFyx6oAscwTGDnXb" alt="打包工位">
+      <figcaption><b>图 26</b>　打包工位。标识、俄语标签、合格证明随货，是 2027 年入仓的三个硬条件。</figcaption>
+    </figure>
+  </div>
+
+  <p>标识制度的实质是把"库存是否合法"变成一个可扫码验证的状态。对跨境卖家的影响集中在两点：一是必须在上架前完成打标，无法再"先卖后补"；二是未售出库存如果未在期限内完成标识，将无法通过平台销售，只能退运或销毁。玩具类的 2027 年 2 月 28 日是一个硬截止日，跨年备货必须在此之前完成标识或清库。</p>
+
+  <h3 class="sub">EAC 认证与一般贸易准入</h3>
+  <p>儿童玩具适用 ТР ТС 008/2011 技术法规，需 EAC 合格证书；化妆品适用 ТР ТС 009/2011；低压电器适用 ТР ТС 004/2011 与 020/2011。一般贸易进口需报关、缴纳进口环节增值税（标准税率 22%，可抵扣进项）与关税，并完成俄语标签、说明书与合格证明的随货要求。</p>
+  <p>合规差异直接改变了成本结构：跨境模式下，卖家承担的是"零售端 22% 增值税"，不可抵扣；一般贸易模式下，承担的是"进口端 22% 增值税 + 关税"，但增值税可抵扣。对年销千万卢布以上的单品，一般贸易的实际税负低于跨境，这也是 2027 年之后"海外仓 + 本土公司"模式加速普及的根本原因。</p>
+
+  <h3 class="sub">物流、仓储与支付的三项变化</h3>
+  <p>物流端，2026 年平台仓配的重点从"扩仓"转向"抗风险"：无人机袭击导致主要平台仓库多次停摆，平台把部分自营仓改为卖家自管仓（FBS），并要求卖家自备保险。跨境侧，Ozon 在哈尔滨、东莞、霍尔果斯等地的前置仓把时效压到 7—10 天，但前置仓的入仓标准与国内仓差异较大，需提前做贴标与规格核验。</p>
+  <p>支付端，消费者侧以银行卡、СБП（快速支付系统）与平台钱包为主，收单费率约 1.5%；卖家侧的回款周期与费率绑定，形成"账期换佣金"的定价结构。2026 年 9 月起，跨境结算的合规审查趋严，涉及两用物项的品类（精密仪器、部分电子元件）需提供最终用户声明。</p>
+
+  <!-- ===== 07 ===== -->
+  <h2 class="sec" id="s7"><em>07</em>商业可行性：单位经济压力测试</h2>
+  <p class="deck">制度变化最终要落到一张损益表上。本章用两个典型 SKU 做压力测试，一个代表"高客单价轻小件"（跨境的最优解），一个代表"低客单价标品"（跨境的死亡区）。</p>
+
+  <figure>
+    <img class="cool" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LTdGbzdc3owL07xdw0IcpQS8nFh" alt="双轨供应链概念插画">
+    <figcaption><b>图 27</b>　双轨结构：跨境小包负责测款与长尾，海运与铁路的整柜负责放量与摊薄固定成本。</figcaption>
+  </figure>
+
+  <h3 class="sub">九段成本结构：跨境与本土的真实差距</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 10</b>　跨境与本土的成本项对照</caption>
+    <colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+    <thead><tr><th>成本段</th><th>跨境（rFBS / FBP）</th><th>本土店（FBO / FBS）</th></tr></thead>
+    <tbody>
+      <tr><td>采购成本</td><td>1688 出厂价 + 国内运费</td><td>同左，另加二次包装与贴标</td></tr>
+      <tr><td>头程</td><td>空运 7—12 天，或铁路 20—25 天</td><td>海运 35—45 天 + 清关 + 拖车</td></tr>
+      <tr><td>关税与进口税</td><td>200 欧元以下免关税；2027 年起 22% 增值税</td><td>按品类关税 + 22% 进口增值税（可抵扣）</td></tr>
+      <tr><td>平台佣金</td><td>1%—12%</td><td>24.5%—55%</td></tr>
+      <tr><td>履约费</td><td>跨境干线 + 本地派送 200—250 卢布/件</td><td>FBO 配送 80—88 卢布（1 升内、300 卢布以上）+ 自提点 15 卢布</td></tr>
+      <tr><td>收单费</td><td>约 1.5%</td><td>约 1.5%</td></tr>
+      <tr><td>退货与货损</td><td>8%—15%（按类目），退件多数不可二次销售</td><td>5%—10%，可回仓二次销售</td></tr>
+      <tr><td>合规成本</td><td>EAC、标识、俄语标签，按 SKU 摊销</td><td>同左，另加进口商资质与年度审计</td></tr>
+      <tr><td>资金成本</td><td>回款 14—30 天，账期换佣金可调</td><td>回款 7—14 天，但备货占款 60—90 天</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 class="sub">压力测试一：7,000 卢布的耳机，跨境仍能守住 24% 净留存</h3>
+
+  <div class="chart">
+    <div class="ct">7,000 卢布耳机的成本拆解：增值税吃掉的正是毛利</div>
+    <div class="cs">单位：卢布　｜　净留存 = GMV 减去全部直接成本（未扣广告、退货、管理费）</div>
+    <svg viewBox="0 0 720 250" role="img" aria-label="耳机成本拆解对比">
+      <g font-size="12" fill="#4A332A">
+        <text x="0" y="46">2026 年</text><text x="0" y="150">2027 年</text>
+      </g>
+      <g font-size="12.5" font-weight="600" fill="#2A1712" text-anchor="end">
+        <text x="620" y="20">净留存 2,934（41.9%）</text>
+        <text x="620" y="124">净留存 1,672（23.9%）</text>
+      </g>
+      <!-- 2026 -->
+      <g>
+        <rect x="60" y="28" width="240" height="34" fill="#8A6A55"/>
+        <rect x="300" y="28" width="8" height="34" fill="#D8BE93"/>
+        <rect x="308" y="28" width="25.8" height="34" fill="#E6D2B0"/>
+        <rect x="333.8" y="28" width="35" height="34" fill="#5A3626"/>
+        <rect x="368.8" y="28" width="16.4" height="34" fill="#4A332A"/>
+        <rect x="385.2" y="28" width="234.8" height="34" fill="#2A1712"/>
+      </g>
+      <!-- 2027 -->
+      <g>
+        <rect x="60" y="132" width="240" height="34" fill="#8A6A55"/>
+        <rect x="300" y="132" width="8" height="34" fill="#D8BE93"/>
+        <rect x="308" y="132" width="25.8" height="34" fill="#E6D2B0"/>
+        <rect x="333.8" y="132" width="35" height="34" fill="#5A3626"/>
+        <rect x="368.8" y="132" width="16.4" height="34" fill="#4A332A"/>
+        <rect x="385.2" y="132" width="101" height="34" fill="#B3231C"/>
+        <rect x="486.2" y="132" width="133.7" height="34" fill="#2A1712"/>
+        <text x="435" y="184" font-size="10.5" fill="#B3231C" text-anchor="middle">增值税 1,262</text>
+      </g>
+      <g font-size="11" fill="#4A332A">
+        <rect x="60" y="205" width="10" height="10" fill="#8A6A55"/><text x="76" y="214">采购 3,000</text>
+        <rect x="160" y="205" width="10" height="10" fill="#D8BE93"/><text x="176" y="214">包装 100</text>
+        <rect x="250" y="205" width="10" height="10" fill="#E6D2B0"/><text x="266" y="214">头程 323</text>
+        <rect x="340" y="205" width="10" height="10" fill="#5A3626"/><text x="356" y="214">佣金 437.5</text>
+        <rect x="445" y="205" width="10" height="10" fill="#4A332A"/><text x="461" y="214">收单与派送 205</text>
+        <rect x="575" y="205" width="10" height="10" fill="#B3231C"/><text x="591" y="214">增值税</text>
+      </g>
+    </svg>
+    <div class="src">假设：行业平均，佣金 6.25%（Ozon Global 3C 类目），收单 1.5%，本地派送 100 卢布；头程 323 卢布 ≈ 10 美元/公斤 × 0.35 kg（含包装）。头程 ±50% 时净留存 21.6%—26.2%，叠加退货 5%—12% 与广告 8%—12% 后为 8%—15%。</div>
+  </div>
+  <p class="fignote"><b>图 28</b>　即便 22% 增值税全额计入，7,000 卢布的耳机仍有 23.9% 的净留存；再扣广告（8%—12%）与退货（5%—12%），营业利润率 8%—15%，中位约 12%。</p>
+
+  <p>结论：这类"高客单价 + 低佣金类目 + 轻小件"的组合，是 2027 年之后跨境唯一还成立的结构。</p>
+
+  <h3 class="sub">压力测试二：1,000 卢布的浴巾，跨境已经算不过来</h3>
+  <p>本土店模式下，1,000 卢布的浴巾按高阶梯佣金 52% 计 520 卢布，收单 15 卢布，配送 88 卢布，自提点 15 卢布，合计 638 卢布、占 GMV 63.8%，剩余 362 卢布覆盖采购、头程与利润——只有在家纺类目能做到 250 卢布以内的到岸成本时才成立。</p>
+  <p>跨境模式下，2027 年起增值税 180.3 卢布（1,000 减去 819.7），佣金 9% 计 90 卢布，收单 15 卢布，干线加派送 200—250 卢布，合计 485.3—535.3 卢布，剩余 464.7—514.7 卢布。看似比本土好，但这 465—515 卢布要覆盖采购、头程、退货与广告：家纺到岸成本通常在 300—400 卢布，退货率 8%—12%，广告 8%——三项相加已经超过 400 卢布。结论是这条 SKU 在 2027 年基本没有利润空间。</p>
+
+  <div class="chart">
+    <div class="ct">1,000 卢布浴巾：三种模式可用于采购的余额</div>
+    <div class="cs">单位：卢布　｜　零售价 1,000 卢布，条形长度即可覆盖采购与利润的金额</div>
+    <svg viewBox="0 0 720 230" role="img" aria-label="浴巾模式对比">
+      <g font-size="11.5" fill="#4A332A">
+        <text x="0" y="42">本土店（52% 佣金）</text><text x="0" y="102">跨境 2026 年</text><text x="0" y="162">跨境 2027 年</text>
+      </g>
+      <rect x="150" y="28" width="181" height="20" fill="#8A6A55"/>
+      <rect x="150" y="88" width="310" height="20" fill="#5F6B3F"/>
+      <rect x="150" y="148" width="257" height="20" fill="#B4802E"/>
+      <g font-size="12" font-weight="600" fill="#2A1712">
+        <text x="339" y="43">362</text><text x="468" y="103">570—620</text><text x="415" y="163">465—515</text>
+      </g>
+      <line x1="400" y1="20" x2="400" y2="180" stroke="#B3231C" stroke-dasharray="4 3"/>
+      <text x="404" y="196" font-size="10.5" fill="#B3231C">约 400 卢布：采购 + 头程 + 退货 + 广告的成本线</text>
+    </svg>
+    <div class="src">跨境履约含收单 15 卢布与干线派送 200—250 卢布。</div>
+  </div>
+  <p class="fignote"><b>图 29</b>　增值税对低客单价商品的杀伤不成比例：同样是 22%，7,000 卢布的商品未扣流量成本还剩 24%，1,000 卢布的商品只剩 465—515 卢布，去覆盖 404—512 卢布的采购、头程、退货与广告，打平到亏损约 50 卢布。</p>
+
+  <h3 class="sub">四种进入模式的适用条件</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 11</b>　四种进入模式与 2027 年后的判断</caption>
+    <colgroup><col style="width:16%"><col style="width:34%"><col style="width:26%"><col style="width:24%"></colgroup>
+    <thead><tr><th>模式</th><th>结构与成本</th><th>适用条件</th><th>2027 年后的判断</th></tr></thead>
+    <tbody>
+      <tr><td>跨境直邮（rFBS）</td><td>佣金 1%—12%，时效 10—15 天，无库存前置</td><td>测款期、SKU 极碎、单量小</td><td>保留，用于测款与长尾，不做主力</td></tr>
+      <tr><td>跨境前置仓（FBP）</td><td>佣金 1%—12%，时效 7—10 天，需入仓备货</td><td>已验证的爆款，单 SKU 月销 300 件以上</td><td>主力模式，但需按 22% 重算定价</td></tr>
+      <tr><td>本土店（FBO / FBS）</td><td>佣金 24.5%—55%，进口增值税可抵扣</td><td>高毛利、高复购、有本地公司主体</td><td>放量模式，2027 年相对优势上升</td></tr>
+      <tr><td>品牌直营（独立站 + 线下）</td><td>获客成本高，但无平台佣金</td><td>有品牌资产、复购率 20% 以上</td><td>长期解，短期不具备经济性</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>四种模式构成时间上的接力：用跨境直邮测款，用跨境前置仓验证，用本土店放量，用品牌直营做复购。2027 年的关键决策落在时点上：把某个 SKU 从上一个模式搬到下一个模式，比选哪个模式更重要。</p>
+
+  <!-- ===== 08 ===== -->
+  <h2 class="sec" id="s8"><em>08</em>风险清单与先行指标</h2>
+  <p class="deck">本章列会影响损益的风险，每项配一个可观测的先行指标，便于按月跟踪。</p>
+
+  <h3 class="sub">五类风险及其传导路径</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 12</b>　风险传导与缓释</caption>
+    <colgroup><col style="width:14%"><col style="width:36%"><col style="width:20%"><col style="width:30%"></colgroup>
+    <thead><tr><th>风险</th><th>传导路径</th><th>影响量级</th><th>缓释手段</th></tr></thead>
+    <tbody>
+      <tr><td>制度风险</td><td>增值税与标识同时落地，合规成本前置，现金流承压</td><td>低客单价 SKU 利润归零</td><td>提前按含税价重算，砍掉毛利低于 45% 的 SKU</td></tr>
+      <tr><td>汇率风险</td><td>卢布对美元 2027 年预计贬值 10.7%，回款折算缩水</td><td>净利率 -5 至 -8 个百分点</td><td>定价内含 8%—12% 缓冲，缩短回款周期</td></tr>
+      <tr><td>平台风险</td><td>佣金上调、强制 FBS、仓储事故导致断货</td><td>单平台营收波动 ±20%</td><td>双平台运营，不把库存压在单一仓</td></tr>
+      <tr><td>合规风险</td><td>两用物项审查、EAC 证书失效、标识不合规下架</td><td>整批库存无法销售</td><td>建立 SKU 级合规档案，证书到期前 90 天预警</td></tr>
+      <tr><td>通道风险</td><td>HS 9804 低值通道被收紧，小包清关时效与成本突变</td><td>时效 +10 天、成本 +15%</td><td>保留一般贸易与海外仓的替代路径</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 class="sub">六项按月跟踪的先行指标</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 13</b>　先行指标与触发条件</caption>
+    <colgroup><col style="width:7%"><col style="width:44%"><col style="width:49%"></colgroup>
+    <thead><tr><th class="num">#</th><th>指标</th><th>触发判断</th></tr></thead>
+    <tbody>
+      <tr><td class="num">01</td><td>АКИТ 月度通报的本土/跨境拆分</td><td>跨境占比连续两个月下滑，说明税制预期已开始抑制需求</td></tr>
+      <tr><td class="num">02</td><td>Data Insight 的订单量与客单价</td><td>单量增速与 GMV 增速的差值扩大，意味着低价化加深</td></tr>
+      <tr><td class="num">03</td><td>Ozon 与 Wildberries 的季度 GMV 与卖家营收</td><td>两者背离持续两个季度，说明平台格局已实质转移</td></tr>
+      <tr><td class="num">04</td><td>俄央行美元兑卢布年均预测</td><td>2027 年预测值从 88 上修至 92 以上，需立即重算净利率</td></tr>
+      <tr><td class="num">05</td><td>联邦税务局关于 174.4 条的实施细则</td><td>重点看计算基数是否含运费、退货是否可退</td></tr>
+      <tr><td class="num">06</td><td>诚实标签系统的品类扩围公告</td><td>新增品类通常给 6—9 个月过渡期，是清库窗口</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <!-- ===== 09 ===== -->
+  <h2 class="sec" id="s9"><em>09</em>战略建议：三类企业的三条路径</h2>
+  <p class="deck">2027 年的市场会分层。以下建议按企业类型给出，均对应前文的测算。</p>
+
+  <h3 class="sub">工厂型：用跨境测款，用一般贸易放量</h3>
+  <p>工厂的优势是成本与柔性，劣势是缺乏本地运营与合规能力。建议路径：先用跨境前置仓（FBP）测 10—20 个 SKU，用 6 个月时间筛出 2—3 个净留存率 25% 以上的单品；再对这些单品启动 EAC 认证与一般贸易备案，转本土店放量。这一路径的关键是接受测款阶段的低毛利，把跨境当作市场调研而非利润来源。</p>
+
+  <h3 class="sub">贸易型：收缩 SKU，做深合规与内容</h3>
+  <p>贸易商的优势是选品与供应链整合，劣势是同质化。2027 年之后，纯价格竞争的空间被 22% 增值税压掉，建议把 SKU 数量压缩 50%—70%，把资源投入两件事：一是合规（诚实标签、EAC、俄语内容），二是内容（测评视频、达人分销）。前者的价值是"不掉队"，后者的价值是"溢价 10%—15%"。</p>
+
+  <h3 class="sub">品牌型：以本地公司主体承接税负</h3>
+  <p>品牌商的优势是复购与溢价，应尽早设立俄本地公司或与本地进口商合作，把 22% 增值税转为可抵扣的进项税。同时用一般贸易方式进口，把关税与增值税纳入正常的成本结构，不再依赖跨境通道的免税额度。这一路径的前期投入最大，但在 2027 年之后是唯一能规模化且可持续的结构。</p>
+
+  <h3 class="sub">四道护城河：合规资产、履约密度、内容能力、品类宽度</h3>
+  <div class="quote-grid">
+    <div class="qcard">
+      <div class="q">MOAT 01</div>
+      <div class="v">合规资产</div>
+      <div class="d">EAC 证书、标识系统对接、SKU 级合规档案。建设周期 6—12 个月，一旦建成就是准入门槛，确定性最高、可复制性最低，应作为第一优先级投入。</div>
+    </div>
+    <div class="qcard">
+      <div class="q">MOAT 02</div>
+      <div class="v">履约密度</div>
+      <div class="d">在 3—5 个区域前置库存，把时效压到 3 天以内。需要与平台仓或第三方海外仓绑定，本质是资金门槛而非技术门槛。</div>
+    </div>
+    <div class="qcard">
+      <div class="q">MOAT 03</div>
+      <div class="v">内容能力</div>
+      <div class="d">俄语测评、达人分销、站内短视频。这是唯一能对抗平台流量成本上升的手段，但效果依赖持续投入，不存在一次性解决方案。</div>
+    </div>
+    <div class="qcard">
+      <div class="q">MOAT 04</div>
+      <div class="v">品类宽度</div>
+      <div class="d">在单一高增类目里做深 SKU。宠物、手工、汽配的共同特征是可容纳 500 个以上有效 SKU 而不内卷。</div>
+    </div>
+  </div>
+
+  <!-- ===== 10 ===== -->
+  <h2 class="sec" id="s10"><em>10</em>结论</h2>
+  <p>俄罗斯电商在 2026 年仍然是增长的，2027 年也不会萎缩，但增长的性质变了：从"渗透率红利 + 佣金套利"驱动的普涨，变为"合规能力 + 品类选择"驱动的结构性分化。22% 增值税把跨境与本土拉到同一条成本起跑线上；诚实标识与 EAC 则是把"能不能卖"从灰色地带拉回规则之内。</p>
+  <p>对卖家的含义很直接：凡是靠"低客单价、低毛利、低合规"跑量的模型，2027 年都会失效；凡是能在 3,000 卢布以上客单价、50% 以上毛利、完备合规三项上同时成立的结构，扣掉流量与退货成本后仍有 8%—15% 的营业利润率（中位约 12%）。上述利润率来自两个压力测试的行业平均测算。</p>
+
+  <div class="pull">低值铺货的算术已经不成立；剩下的空间属于"算得清合规成本"的人。<span>—— 本报告的核心判断</span></div>
+
+  <p>接下来按季度跟踪三件事：一是 174.4 条的实施细则是否允许跨期抵扣运费；二是诚实标签对跨境包裹的查验比例与处罚力度；三是 Wildberries 的仓储修复进度与份额能否在 2027 年上半年止跌。这三项任何一项变动，都会改写上面的量化结论。</p>
+
+  <!-- ===== 附录 ===== -->
+  <h2 class="sec" id="appendix"><em>A</em>附录</h2>
+
+  <h3 class="sub">A1　指标定义</h3>
+  <div class="tblwrap">
+  <table><caption><b>表 14</b>　核心指标口径</caption>
+    <colgroup><col style="width:20%"><col style="width:50%"><col style="width:30%"></colgroup>
+    <thead><tr><th>指标</th><th>定义</th><th>本文采用口径</th></tr></thead>
+    <tbody>
+      <tr><td>线上交易额（GMV）</td><td>平台与独立站在统计期内完成的商品交易总额</td><td>АКИТ 新口径 / Data Insight 订单口径</td></tr>
+      <tr><td>净实现销售额</td><td>扣除退货、取消与折扣后的实际结算金额</td><td>平台财报口径</td></tr>
+      <tr><td>线上渗透率</td><td>线上交易额 ÷ 社会消费品零售总额</td><td>АКИТ 通报值，同报告内同期对照</td></tr>
+      <tr><td>净留存率</td><td>GMV 扣除采购、头程、佣金、履约、税费、收单后的余额占 GMV 比重</td><td>不含广告、退货、管理费</td></tr>
+      <tr><td>客单价</td><td>GMV ÷ 订单数</td><td>按品类分别统计</td></tr>
+      <tr><td>跨境占比</td><td>跨境交易额 ÷ 线上交易总额</td><td>АКИТ 口径为 3.4%</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 class="sub">A2　术语</h3>
+  <ul class="pts">
+    <li><b>FBO / FBS / rFBS / FBP：</b>平台仓发货 / 卖家仓发货 / 跨境卖家仓发货 / 跨境平台前置仓发货。</li>
+    <li><b>ПВЗ：</b>自提点，消费者自取与验货的线下网点。</li>
+    <li><b>诚实标签（Честный знак）：</b>俄商品追溯系统，以 DataMatrix 码实现单品级追溯。</li>
+    <li><b>EAC：</b>欧亚经济联盟合格认证标志，证明产品符合海关联盟技术法规。</li>
+    <li><b>СБП：</b>俄罗斯快速支付系统，支持跨行即时转账与二维码支付。</li>
+    <li><b>HS 9804：</b>中国海关第 98 章项下"低值简易通关"八位编码（98040000），用于低值货物简化报关。</li>
+  </ul>
+
+  <div class="refs">
+    <h3 class="sub" style="margin-top:0">A3　参考来源</h3>
+    <ol>
+      <li>俄罗斯央行：《2026 年 12 月宏观调查》，<a href="https://cbr.ru/eng/statistics/ddkp/mo_br/">cbr.ru</a>，2026 年 12 月。</li>
+      <li>TASS：《俄央行调查：2027 年美元兑卢布年均 88.0》，<a href="https://tass.com/economy/2231991">tass.com</a>，2026 年 12 月。</li>
+      <li>对外经济贸易大学数字经济实验室：《中俄货物贸易月度监测报告（2026 年 1—10 月）》，<a href="https://delab.uibe.edu.cn/docs/2026-12/bd4bbd96f5f54711808b23a405c6468e.pdf">delab.uibe.edu.cn</a>，2026 年 11 月。</li>
+      <li>bne IntelliNews：《China's mystery low-value exports to Russia surge》，<a href="https://www.intellinews.com/chinas-mystery-low-value-exports-to-russia-surge-as-dual-use-trade-stays-high-471209/">intellinews.com</a>，2026 年 9 月。</li>
+      <li>ECOMHUB：《АКИТ 与 Data Insight 口径对比》，<a href="https://ecomhub.ru/akit-data-insight-ecomhub-research-russian-ecommerce-online-retail-marketplaces-regions-cross-border-retail-2026/">ecomhub.ru</a>，2026 年。</li>
+      <li>Data Insight：《2026 年电商预测》，<a href="https://datainsight.ru/sites/default/files/DI-Forecast2026.pdf">datainsight.ru</a>，2026 年 11 月。</li>
+      <li>Клерк：《Data Insight 下调 2026 年预测》，<a href="https://www.klerk.ru/buh/articles/721436/">klerk.ru</a>，2026 年 11 月。</li>
+      <li>PROFASHION：《仓储袭击对各品类的影响》，<a href="https://profashion.ru/business/retail/odezhda-voshla-v-chislo-naibolee-postradavshikh-ot-atak-na-sklady-marketpleysov-kategoriy/">profashion.ru</a>，2026 年。</li>
+      <li>АКИТ：《2026 年前 9 个月线上交易 10.85 万亿卢布》，<a href="https://www.akit.ru/news/pochti-11-trln-obyom-internet-torgovli-v-rossii-za-9-mesyatsev-2026-goda">akit.ru</a>，2026 年 11 月。</li>
+      <li>RETAILER：《Wildberries 与 Ozon 合计份额或达 77%》，<a href="https://retailer.ru/dolja-wildberries-i-ozon-na-rynke-onlajn-torgovli-mozhet-dostich-77-v-2026-godu/">retailer.ru</a>，2026 年。</li>
+      <li>Forbes：《2026 年俄罗斯互联网企业价值榜》，<a href="https://www.forbes.ru/tekhnologii/556074-lidery-rejtinga-samyh-dorogih-kompanij-runeta-2026">forbes.ru</a>，2026 年。</li>
+      <li>SelSup：《Ozon 如何在估值上超过 Wildberries》，<a href="https://selsup.ru/blog/ekspert-obyasnil-kak-ozon-smog-obognat-wildberries-v-rejtinge-krupnejshih-kompanij/">selsup.ru</a>，2026 年。</li>
+      <li>vc.ru：《Wildberries 买家流向 Ozon 与线下》，<a href="https://vc.ru/marketplace/3171130-pokupateli-wildberries-uhodyat-v-ozon-i-oflajn">vc.ru</a>，2026 年 10 月。</li>
+      <li>Цифра брокер：《Ozon 2026 年二季度财报分析》，<a href="https://cifra-broker.ru/files/7665/">cifra-broker.ru</a>，2026 年。</li>
+      <li>Меркатус：《Ozon 超过 Wildberries：买家去哪了》，<a href="https://merkatys.ru/blog/article/ozon-obognal-wildberries-kuda-ushli-pokupateli-i-chto-delat-selleram">merkatys.ru</a>，2026 年。</li>
+      <li>ECOMHUB：《卖家营收、提价与黑五结果》，<a href="https://ecomhub.ru/wildberries-ozon-seller-turnover-growth-28-percent-price-increases-black-friday-sales-results-disclosure-seller-profitability-2026/">ecomhub.ru</a>，2026 年。</li>
+      <li>生意人报：《МойСклад：平台卖家佣金与费用》，<a href="https://www.kommersant.ru/doc/9183502">kommersant.ru</a>，2026 年。</li>
+      <li>АКИТ：《2025 年俄罗斯线上交易总结》，<a href="https://www.akit.ru/news/analiz-sostoyaniya-internet-torgovli-v-rossii-po-itogam-2025-goda">akit.ru</a>，2026 年。</li>
+      <li>第一频道：《本土电商占线上交易 96.6%》，<a href="https://www.1tv.ru/publikacii/obzor-smi/otechestvennyy-e-commerce-obespechil-96-6-oborota-internet-torgovli-v-rossii">1tv.ru</a>，2026 年。</li>
+      <li>俄罗斯联邦：《第 363-ФЗ 号联邦法律（税法典第一部分修订）》，<a href="https://www.garant.ru/files/2/5/2327152/federalniy_zakon_ot_30_noyabrya_2026_g_363_fz_o_vnesenii_izmeneniy_v_chasti_pervuyu.pdf">garant.ru</a>，2026 年 11 月 30 日。</li>
+      <li>Клерк：《跨境包裹增值税：儿童商品不适用 10% 优惠税率》，<a href="https://www.klerk.ru/user/2733999/722037/">klerk.ru</a>，2026 年 12 月。</li>
+    </ol>
+
+    <div class="colophon">
+      <img class="colo-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UG9ebvE3poqNYGxLuvucXFhDnIg" alt="ROUND2EXPO">
+      <p>本白皮书由 Round2expo 团队独立完成，数据截至 2026 年 12 月 12 日。第三方数据均标注来源，机构预测值均标注为预测。政策条款以俄方官方公布文本为准。</p>
+      <p style="font-size:12px">图片说明：场景图片来自公开报道与图库，概念示意图（图 24、图 27）由团队制作。</p>
+      <div class="sign">Round2expo 团队<br>2026 年 12 月</div>
+    </div>
+
+    <div class="dl">
+      <div class="dl-t">整份白皮书 · 离线阅读
+        <span>A4 排版 · 32 页 · 图表完整 · 无平台角标</span>
+      </div>
+      <a class="dl-btn" href="./whitepaper-2027.pdf" download="2027俄罗斯电商白皮书.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+        下载 PDF
+      </a>
+    </div>
+  </div>
+
+  </main>
+</div>
+</div>
+
+<footer>
+  <div class="in">
+    <img class="foot-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EVpKbHw5VotfypxDNEpct08znhQ" alt="ROUND2EXPO">
+    <span>2027 俄罗斯电商白皮书 · 合规重塑期的市场结构与出海路径</span>
+    <span>数据截至 2026-12-12</span>
+  </div>
+</footer>
+
+<script>
+// 阅读进度
+var prog=document.getElementById('prog');
+function upd(){
+  var h=document.documentElement;
+  var p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;
+  prog.style.width=Math.min(100,Math.max(0,p))+'%';
+}
+document.addEventListener('scroll',upd,{passive:true});upd();
+
+// 目录高亮
+var links=[].slice.call(document.querySelectorAll('.toc a'));
+var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function hl(){
+  var y=window.scrollY+120,idx=0;
+  targets.forEach(function(t,i){if(t&&t.offsetTop<=y)idx=i;});
+  links.forEach(function(a,i){a.classList.toggle('on',i===idx);});
+}
+document.addEventListener('scroll',hl,{passive:true});hl();
+
+// 图片加载失败自动重试（CDN 偶发限流）
+function retryImg(img){
+  var n=parseInt(img.dataset.r||'0',10);
+  if(n>=4||!img.src)return;
+  img.dataset.r=n+1;
+  var base=img.src.split('?')[0];
+  setTimeout(function(){img.src=base+'?retry='+n+'-'+Date.now();},700*(n+1));
+}
+window.addEventListener('error',function(e){
+  var t=e.target;
+  if(t&&t.tagName==='IMG')retryImg(t);
+},true);
+
+// 首屏封面立即加载，其余按滚动懒加载，避免一次性并发拉取
+[].forEach.call(document.images,function(img){
+  img.decoding='async';
+  if(img.getBoundingClientRect().top<window.innerHeight*1.5){img.loading='eager';}
+  else{img.loading='lazy';}
+});
+// 已在监听器挂载前失败的图片补一次
+setTimeout(function(){[].forEach.call(document.images,function(i){if(i.complete&&!i.naturalWidth)retryImg(i);});},1200);
+</script>
+</body>
+</html>
